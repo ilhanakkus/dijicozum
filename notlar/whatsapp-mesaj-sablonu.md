@@ -116,3 +116,8 @@ Kullanıcı numarayı yeniden bağladı. Güvenli tempo: günde en fazla 8 mesaj
 - Örnek çok küçük (18 mesaj, en fazla 1 gerçek yanıt); fark istatistiksel olarak anlamlı değil. Sonuç yön gösterir, kesin değil.
 
 - 30.11 kontrol: Kilya Psikoloji "Teşekkürler, şu anda ihtiyaç duymuyoruz" (ret, tekrar yazılmayacak). Diğer 7 B mesajına yanıt yok. İyi Duy ve Akdeniz Deva için yeni yanıt yok.
+
+## 30.11.2026: 5. tur (8 B mesajı, yavaş tempo)
+
+İletilenler (kuyruk #64–71, hepsi B): Cem Gümüş Psikoloji, Onix Psikoloji (otomatik karşılama), Şişli Terapi Enstitüsü, Üsküdar Psikoloji (otomatik karşılama, "dempsikoloji kurumsal numarası"), Rola Psikoloji, Ankara Psikolog Merkezi (otomatik karşılama, Klinik Psikolog Umut Kılıç), Eka Psikoloji, Yankı Psikoloji.
+- Uyarı ya da kısıtlama görülmedi. Sıradaki: kuyruk #72.
