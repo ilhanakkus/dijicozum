@@ -114,3 +114,5 @@ Kullanıcı numarayı yeniden bağladı. Güvenli tempo: günde en fazla 8 mesaj
 - A linkine gelen tıklamalar ölçülemedi: ntfy kayıtları 12 saat tutuyor, 26.11 tıklamaları silinmiş.
 - **Karar önerisi:** Kuyruğun kalanına B metniyle ("Randevuları hâlâ WhatsApp'tan mı alıyorsunuz? … incelemek ister misiniz?") devam edilsin, linki yalnızca olumlu yanıt verenlere gönderilsin. Bu, kısıtlama sonrası belirlenen yavaş tempoyla da uyumlu (linksiz mesaj spam sayılma riskini azaltır).
 - Örnek çok küçük (18 mesaj, en fazla 1 gerçek yanıt); fark istatistiksel olarak anlamlı değil. Sonuç yön gösterir, kesin değil.
+
+- 30.11 kontrol: Kilya Psikoloji "Teşekkürler, şu anda ihtiyaç duymuyoruz" (ret, tekrar yazılmayacak). Diğer 7 B mesajına yanıt yok. İyi Duy ve Akdeniz Deva için yeni yanıt yok.
