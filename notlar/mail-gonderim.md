@@ -476,3 +476,12 @@ Yanıt takibine eklendi (15 kampanya, 261 işletme).
 ### Hatırlatma kampanyası, 1. gün (26.11.2026)
 
 Kullanıcı onay verdi ("Gönder"). Gönderilen: 35/35, kuyruğun 1–35. satırları (diş, güzellik, fizyoterapinin ilk 4'ü). Hepsi ilk mailin dizisinde "Re:" yanıtı olarak, merhaba@'dan gitti; gönderilmiş klasöründe 35 dizi doğrulandı. Kuyruk: [hatirlatma-kuyruk.md](hatirlatma-kuyruk.md); kalan 220 işletme ~7 günde gönderilecek.
+
+### Hatırlatma kampanyası, 2. gün (30.11.2026)
+
+- 27.11'deki zamanlanmış çalışma yalnızca Diafiz'i (satır 36) gönderdi, sonra API bağlantı hatasıyla düştü; kuyruğa işlenmemişti. Gmail'de doğrulandı, satır "27 Kas" olarak işaretlendi.
+- Akdeniz Deva (satır 43) atlandı: 26.11'de WhatsApp'tan olumlu yanıt ("olabilir") vermişti; hatırlatma maili uygunsuz olurdu.
+- Gönderim öncesi Gmail'de gerçek yanıt yok (yalnızca Hepsiburada/Instagram bildirimleri).
+- Gönderilen: 35/35, kuyruğun 37–42 ve 44–72. satırları (fizyoterapi, pilates, veterinerin ilk 9'u). Hepsi ilk mailin dizisinde "Re:" yanıtı, merhaba@'dan, tek alıcı.
+- Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/11/30` araması 35 dizi döndürdü, gönderim sayısıyla eşit.
+- Kalan: 183 işletme (73–255).

@@ -39,43 +39,43 @@
 | 33 | M Terapi | mterapi@outlook.com | fizyoterapi | fizyo | danışanınız | 26 Kas |
 | 34 | Ulus Fizyoterapi | info@ulusfizyoterapi.com | fizyoterapi | fizyo | danışanınız | 26 Kas |
 | 35 | Fizyonef | info@nefizyoterapi.com | fizyoterapi | fizyo | danışanınız | 26 Kas |
-| 36 | Diafiz | info@diafiz.com | fizyoterapi | fizyo | danışanınız |  |
-| 37 | Borfiz | bilgi@borfiz.com.tr | fizyoterapi | fizyo | danışanınız |  |
-| 38 | Nilüfer Fizyoterapi | info@niluferfizyoterapi.com | fizyoterapi | fizyo | danışanınız |  |
-| 39 | Maltepe Fizik Tedavi | maltepefiziktedavi06@gmail.com | fizyoterapi | fizyo | danışanınız |  |
-| 40 | Enerji Tıp Merkezi | bilgi@enerjitipmerkezi.com | fizyoterapi | fizyo | danışanınız |  |
-| 41 | Fzt. Fatma Aslan | info@fizyoterapistfatmaaslan.com | fizyoterapi | fizyo | danışanınız |  |
-| 42 | Atafiz | info@atafiz.com | fizyoterapi | fizyo | danışanınız |  |
-| 43 | Akdeniz Deva | info@akdenizdeva.com | fizyoterapi | fizyo | danışanınız |  |
-| 44 | FizyoNatural | fizyonatural@gmail.com | fizyoterapi | fizyo | danışanınız |  |
-| 45 | Yusuf Onkol Fizik Tedavi | info@yusufonkol.com | fizyoterapi | fizyo | danışanınız |  |
-| 46 | Terapilates | info@terapilates.com.tr | pilates | pilates | üyeniz |  |
-| 47 | Zeo Pilates | info@zeopilates.com | pilates | pilates | üyeniz |  |
-| 48 | Naura Pilates Studio | info@naurapilates.com.tr | pilates | pilates | üyeniz |  |
-| 49 | Burcu Yanardağ Pilates | yanardag.burcu@hotmail.com | pilates | pilates | üyeniz |  |
-| 50 | Gen Pilates | bilgi@genpilates.com | pilates | pilates | üyeniz |  |
-| 51 | Plus Pilates | info@pluspilatespt.com | pilates | pilates | üyeniz |  |
-| 52 | Beşiktaş Stüdyo | bilgi@besiktasstudyo.com.tr | pilates | pilates | üyeniz |  |
-| 53 | The Cove Pilates | info@thecovepilates.com | pilates | pilates | üyeniz |  |
-| 54 | Slimlife Studio | info@slimlifestudio.com.tr | pilates | pilates | üyeniz |  |
-| 55 | Joya Studio | info@joyastudio.net | pilates | pilates | üyeniz |  |
-| 56 | Aqua Pilates | info@aquapilates.com.tr | pilates | pilates | üyeniz |  |
-| 57 | Ankara Pilates | info@ankarapilates.net | pilates | pilates | üyeniz |  |
-| 58 | Fizyofiplus | info@fizyofiplus.com | pilates | pilates | üyeniz |  |
-| 59 | Reformer İstanbul | bilgi@reformeristanbul.com | pilates | pilates | üyeniz |  |
-| 60 | Sun Reformer Pilates | sunreformerpilates@gmail.com | pilates | pilates | üyeniz |  |
-| 61 | Pera Pilates | perapilates@gmail.com | pilates | pilates | üyeniz |  |
-| 62 | Studio Love Pilates | info@studiolovepilates.com | pilates | pilates | üyeniz |  |
-| 63 | PiaForm | piaform@hotmail.com | pilates | pilates | üyeniz |  |
-| 64 | Ataşehir Veteriner Kliniği | info@atasehirveteriner.com | veteriner | veteriner | hayvan sahibi |  |
-| 65 | Vet34 | iletisim@vet34.com | veteriner | veteriner | hayvan sahibi |  |
-| 66 | Leylek Vet | info@leylekvet.com | veteriner | veteriner | hayvan sahibi |  |
-| 67 | Papyon Veteriner | papyonveteriner@gmail.com | veteriner | veteriner | hayvan sahibi |  |
-| 68 | Vetasgon Kartal Veteriner | info@vetasgonkartalveteriner.com | veteriner | veteriner | hayvan sahibi |  |
-| 69 | Anemon Veteriner Kliniği | info@anemonveteriner.com | veteriner | veteriner | hayvan sahibi |  |
-| 70 | Heka Veteriner Kliniği | hekavet@gmail.com | veteriner | veteriner | hayvan sahibi |  |
-| 71 | İstanbulVet | info@istvetklinik.com | veteriner | veteriner | hayvan sahibi |  |
-| 72 | Kadıköy Veteriner | bilgi@kadikoyveteriner.net | veteriner | veteriner | hayvan sahibi |  |
+| 36 | Diafiz | info@diafiz.com | fizyoterapi | fizyo | danışanınız | 27 Kas |
+| 37 | Borfiz | bilgi@borfiz.com.tr | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 38 | Nilüfer Fizyoterapi | info@niluferfizyoterapi.com | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 39 | Maltepe Fizik Tedavi | maltepefiziktedavi06@gmail.com | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 40 | Enerji Tıp Merkezi | bilgi@enerjitipmerkezi.com | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 41 | Fzt. Fatma Aslan | info@fizyoterapistfatmaaslan.com | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 42 | Atafiz | info@atafiz.com | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 43 | Akdeniz Deva | info@akdenizdeva.com | fizyoterapi | fizyo | danışanınız | atlandı: WhatsApp'tan olumlu yanıt verdi |
+| 44 | FizyoNatural | fizyonatural@gmail.com | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 45 | Yusuf Onkol Fizik Tedavi | info@yusufonkol.com | fizyoterapi | fizyo | danışanınız | 30 Kas |
+| 46 | Terapilates | info@terapilates.com.tr | pilates | pilates | üyeniz | 30 Kas |
+| 47 | Zeo Pilates | info@zeopilates.com | pilates | pilates | üyeniz | 30 Kas |
+| 48 | Naura Pilates Studio | info@naurapilates.com.tr | pilates | pilates | üyeniz | 30 Kas |
+| 49 | Burcu Yanardağ Pilates | yanardag.burcu@hotmail.com | pilates | pilates | üyeniz | 30 Kas |
+| 50 | Gen Pilates | bilgi@genpilates.com | pilates | pilates | üyeniz | 30 Kas |
+| 51 | Plus Pilates | info@pluspilatespt.com | pilates | pilates | üyeniz | 30 Kas |
+| 52 | Beşiktaş Stüdyo | bilgi@besiktasstudyo.com.tr | pilates | pilates | üyeniz | 30 Kas |
+| 53 | The Cove Pilates | info@thecovepilates.com | pilates | pilates | üyeniz | 30 Kas |
+| 54 | Slimlife Studio | info@slimlifestudio.com.tr | pilates | pilates | üyeniz | 30 Kas |
+| 55 | Joya Studio | info@joyastudio.net | pilates | pilates | üyeniz | 30 Kas |
+| 56 | Aqua Pilates | info@aquapilates.com.tr | pilates | pilates | üyeniz | 30 Kas |
+| 57 | Ankara Pilates | info@ankarapilates.net | pilates | pilates | üyeniz | 30 Kas |
+| 58 | Fizyofiplus | info@fizyofiplus.com | pilates | pilates | üyeniz | 30 Kas |
+| 59 | Reformer İstanbul | bilgi@reformeristanbul.com | pilates | pilates | üyeniz | 30 Kas |
+| 60 | Sun Reformer Pilates | sunreformerpilates@gmail.com | pilates | pilates | üyeniz | 30 Kas |
+| 61 | Pera Pilates | perapilates@gmail.com | pilates | pilates | üyeniz | 30 Kas |
+| 62 | Studio Love Pilates | info@studiolovepilates.com | pilates | pilates | üyeniz | 30 Kas |
+| 63 | PiaForm | piaform@hotmail.com | pilates | pilates | üyeniz | 30 Kas |
+| 64 | Ataşehir Veteriner Kliniği | info@atasehirveteriner.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 65 | Vet34 | iletisim@vet34.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 66 | Leylek Vet | info@leylekvet.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 67 | Papyon Veteriner | papyonveteriner@gmail.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 68 | Vetasgon Kartal Veteriner | info@vetasgonkartalveteriner.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 69 | Anemon Veteriner Kliniği | info@anemonveteriner.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 70 | Heka Veteriner Kliniği | hekavet@gmail.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 71 | İstanbulVet | info@istvetklinik.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
+| 72 | Kadıköy Veteriner | bilgi@kadikoyveteriner.net | veteriner | veteriner | hayvan sahibi | 30 Kas |
 | 73 | Apex Veteriner Kliniği | info@apexvet.com.tr | veteriner | veteriner | hayvan sahibi |  |
 | 74 | Ortivet | info@ortivet.com | veteriner | veteriner | hayvan sahibi |  |
 | 75 | Borvet | info@borvet.com | veteriner | veteriner | hayvan sahibi |  |
