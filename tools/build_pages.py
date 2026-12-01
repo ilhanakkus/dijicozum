@@ -181,7 +181,7 @@ UI = {
 INDEX_FAQ = {
     "tr": [
         ("Demo gerçekten ücretsiz mi?", "Evet. İşinizi anlattıktan sonra size özel çalışan bir örnek hazırlıyoruz. Beğenmezseniz hiçbir şey ödemezsiniz."),
-        ("Ne kadar tutar?", "İşin kapsamına göre değişir. Örneği gördükten sonra, size yazılı ve net bir fiyat veririz."),
+        ("Ne kadar tutar?", "Online randevu sistemi: ilk ay ücretsiz, sonra aylık 499 TL. Kurulum ücreti ve taahhüt yok, istediğiniz zaman bırakırsınız. Web sitesi, sipariş sistemi ve yapay zeka asistanı için kapsamına göre yazılı fiyat veririz."),
         ("Ne kadar sürede hazır olur?", "Basit bir site veya randevu sistemi genellikle birkaç haftada hazır olur. Telefon uygulaması daha uzun sürer. Süreyi teklifte yazarız."),
         ("Bilgisayardan anlamıyorum, kullanabilir miyim?", "Evet. Kurulumu biz yaparız. Nasıl kullanacağınızı kısa bir videoyla ve gerekirse yazılı olarak anlatırız."),
         ("Site ve alan adı kimin olur?", "Sizin adınıza açarız. Bizimle çalışmayı bıraksanız bile sizde kalır."),
@@ -446,7 +446,7 @@ SERVICES = {
             "faq": [("Müşterinin üye olması gerekir mi?", "Hayır. Müşterinin adını ve telefonunu yazması yeterlidir."),
                     ("Randevuları nasıl görürüm?", "İşletme panelinden görürsünüz. İsterseniz yeni randevu geldiğinde e-posta ile de haber veririz."),
                     ("Kendi web sitemde kullanabilir miyim?", "Evet. Randevu sayfası kendi sitenize eklenebilir ya da ayrı bir adresle çalışabilir."),
-                    ("Ne kadar tutar?", "İşin kapsamına göre değişir. Örneği gördükten sonra yazılı ve net bir fiyat veririz.")],
+                    ("Ne kadar tutar?", "İlk ay ücretsiz, sonra aylık 499 TL. Kurulum ücreti ve taahhüt yok; istediğiniz zaman bırakırsınız, verileriniz size teslim edilir.")],
             "related": ["siparis-sistemi", "web-sitesi", "yapay-zeka-asistani"],
         },
         "siparis-sistemi": {
