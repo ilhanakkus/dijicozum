@@ -51,3 +51,7 @@ SMS başlığı (gönderici adı) kaydı ve İYS yükümlülükleri ayrıca kont
 - Web sitesi fiyat aralıkları satıcı bloglarından; resmî ya da bağımsız bir liste bulunamadı.
 - Netgsm'in "yeni abone" fiyatları kampanya; kalıcı maliyet için standart paket (0,17–0,37 ₺/adet) esas alındı.
 - Önerilen fiyatlar bir öneridir; ilk 3–5 görüşmeden sonra gelen tepkiye göre gözden geçirilmeli.
+
+## 4. Karar (1 Aralık 2026)
+
+Kullanıcı onayıyla siteye yazılan fiyat: **online randevu sistemi ilk ay ücretsiz, sonra aylık 499 TL; kurulum ücreti ve taahhüt yok.** Yukarıdaki 990/1.990 TL önerisinin altında; amaç ilk referans müşterileri almak. SMS hatırlatma bu fiyata dahil değil (maliyeti 100–370 TL/ay); istenirse ayrıca fiyatlanacak.

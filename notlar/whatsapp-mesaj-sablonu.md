@@ -128,3 +128,15 @@ Kuyruk #72–82. İletilen 7 mesaj (hepsi B): Dünya Danışma Merkezi, Aybros P
 - WhatsApp kullanmıyor (4, hepsi "cep" kaynaklı): Dent Oran, Este Lórien, Derma Lazer, Laserlab.
 - 30.11 yanıtları: Eka Psikoloji "Teşekkürler, ilgilenmiyoruz" (ret); Yankı ve Üsküdar otomatik karşılama.
 - Uyarı ya da kısıtlama yok. Sıradaki: #83 (Novar Poliklinik; e-postaya otomatik yanıt vermişti).
+
+## 01.12.2026: Strateji değişikliği
+
+- Neden: yaklaşık 360 e-posta ve 81 WhatsApp mesajına karşılık 2 olumlu yanıt; olumlu yanıt verenler bile demoyu açmadı. Güven (referans yok, "ücretsiz" şüphesi), hissedilmeyen dert, belirsiz fiyat ve herkese aynı mesaj eksik görüldü.
+- Sıcak adaylara (İyi Duy, Akdeniz Deva) 01.12 13:10'da görüşme isteyen takip mesajı gönderildi: "Randevu örneğine bakabildiniz mi? Uygunsanız 5 dakikalık kısa bir görüşmede… Size hangi gün ve saat uyar?"
+- Fiyat kullanıcı onayıyla siteye eklendi: randevu sistemi ilk ay ücretsiz, sonra aylık 499 TL, kurulum ücreti ve taahhüt yok.
+- Soğuk mesajlar artık sektöre özel yazılacak; ilk sektör pilates.
+
+### C metni (pilates stüdyoları)
+"Merhaba, kolay gelsin 🙂 Paket seanslarını ve son dakika iptallerini hâlâ defter ya da WhatsApp'tan mı takip ediyorsunuz? Üyelerin boş derse kendisi yazıldığı, kalan seansını görebildiği küçük bir sayfa hazırladım. İlk ay ücretsiz, sonra aylık 499 TL. İncelemek ister misiniz?"
+- Link yalnızca olumlu yanıt verene gider (demo: randevu-pilates).
+- Kuyrukta yalnızca 4 gönderilmemiş pilates stüdyosu var (#128–131); yeni pilates adayları bulunacak.
