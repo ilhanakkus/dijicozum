@@ -121,3 +121,10 @@ Kullanıcı numarayı yeniden bağladı. Güvenli tempo: günde en fazla 8 mesaj
 
 İletilenler (kuyruk #64–71, hepsi B): Cem Gümüş Psikoloji, Onix Psikoloji (otomatik karşılama), Şişli Terapi Enstitüsü, Üsküdar Psikoloji (otomatik karşılama, "dempsikoloji kurumsal numarası"), Rola Psikoloji, Ankara Psikolog Merkezi (otomatik karşılama, Klinik Psikolog Umut Kılıç), Eka Psikoloji, Yankı Psikoloji.
 - Uyarı ya da kısıtlama görülmedi. Sıradaki: kuyruk #72.
+
+## 01.12.2026: 6. tur (B metni, yavaş tempo)
+
+Kuyruk #72–82. İletilen 7 mesaj (hepsi B): Dünya Danışma Merkezi, Aybros Psikoloji, Sade Psikoloji (otomatik karşılama), Papyon Veteriner, Heka Veteriner Kliniği, Rönesans Veteriner, Bakırköy Lazer.
+- WhatsApp kullanmıyor (4, hepsi "cep" kaynaklı): Dent Oran, Este Lórien, Derma Lazer, Laserlab.
+- 30.11 yanıtları: Eka Psikoloji "Teşekkürler, ilgilenmiyoruz" (ret); Yankı ve Üsküdar otomatik karşılama.
+- Uyarı ya da kısıtlama yok. Sıradaki: #83 (Novar Poliklinik; e-postaya otomatik yanıt vermişti).
