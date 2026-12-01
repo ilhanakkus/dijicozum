@@ -76,41 +76,41 @@
 | 70 | Heka Veteriner Kliniği | hekavet@gmail.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
 | 71 | İstanbulVet | info@istvetklinik.com | veteriner | veteriner | hayvan sahibi | 30 Kas |
 | 72 | Kadıköy Veteriner | bilgi@kadikoyveteriner.net | veteriner | veteriner | hayvan sahibi | 30 Kas |
-| 73 | Apex Veteriner Kliniği | info@apexvet.com.tr | veteriner | veteriner | hayvan sahibi |  |
-| 74 | Ortivet | info@ortivet.com | veteriner | veteriner | hayvan sahibi |  |
-| 75 | Borvet | info@borvet.com | veteriner | veteriner | hayvan sahibi |  |
-| 76 | Rönesans Veteriner | ronesansvet35@gmail.com | veteriner | veteriner | hayvan sahibi |  |
-| 77 | Vetes Veteriner | hi@vetesveteriner.com | veteriner | veteriner | hayvan sahibi |  |
-| 78 | Vetrium Hayvan Hastanesi | info@ankaravetrium.com | veteriner | veteriner | hayvan sahibi |  |
-| 79 | Anatolia Hayvan Hastanesi | anatolia@anatoliapet.com | veteriner | veteriner | hayvan sahibi |  |
-| 80 | Vega Veteriner Kliniği | bilgi@vegaveterinerklinigi.com | veteriner | veteriner | hayvan sahibi |  |
-| 81 | Ata Estetik | info@ataestetik.com | lazer | lazer | müşteriniz |  |
-| 82 | Ankara Lazer | ankaralazer@gmail.com | lazer | lazer | müşteriniz |  |
-| 83 | Laserlab | iletisim@laserlab.tr | lazer | lazer | müşteriniz |  |
-| 84 | Clinika Estetik | info@clinikaestetik.com | lazer | lazer | müşteriniz |  |
-| 85 | Bakırköy Lazer | info@bakirkoylazer.com | lazer | lazer | müşteriniz |  |
-| 86 | MediDerm | info@mediderm.com.tr | lazer | lazer | müşteriniz |  |
-| 87 | Novar Poliklinik | info@novarpoliklinik.com | lazer | lazer | müşteriniz |  |
-| 88 | Dr. Beauty Laser | info@drbeautylaser.com | lazer | lazer | müşteriniz |  |
-| 89 | Aslı Eralp Lazer ve Güzellik | doktoraslieralp@gmail.com | lazer | lazer | müşteriniz |  |
-| 90 | Kent Güzellik Merkezi | kentguzellikbursa@hotmail.com | lazer | lazer | müşteriniz |  |
-| 91 | Duyses İşitme | info@duyses.com.tr | isitme | isitme | danışanınız |  |
-| 92 | İyi Duy İşitme | iyiduyisitme@gmail.com | isitme | isitme | danışanınız |  |
-| 93 | Başkent Ses İşitme | baskentsesisitme@gmail.com | isitme | isitme | danışanınız |  |
-| 94 | Frekans İşitme | frekansisitmemerkezi@gmail.com | isitme | isitme | danışanınız |  |
-| 95 | Nokta İşitme | bilgi@noktaisitme.com | isitme | isitme | danışanınız |  |
-| 96 | Ege İşitme Cihazları | info@egeisitmecihazlari.com | isitme | isitme | danışanınız |  |
-| 97 | Sesplus İşitme | info@sesplus.com.tr | isitme | isitme | danışanınız |  |
-| 98 | Antalya İşitme Cihazları Merkezi | info@antalyaisitme.com | isitme | isitme | danışanınız |  |
-| 99 | Diyalog İşitme | diyalogisitme@gmail.com | isitme | isitme | danışanınız |  |
-| 100 | İstanbul İşitme Merkezi | info@istanbulisitme.com | isitme | isitme | danışanınız |  |
-| 101 | Uzman İşitme Merkezi | bakirkoy@uzmanisitme.com.tr | isitme | isitme | danışanınız |  |
-| 102 | Teta Ses | info@tetases.com.tr | isitme | isitme | danışanınız |  |
-| 103 | Neva İşitme | info@nevaisitme.com | isitme | isitme | danışanınız |  |
-| 104 | Özel Tenis Kursu | info@ozelteniskursu.com | tenis | tenis | üyeniz |  |
-| 105 | Tennis Club | info@tennisclub.com.tr | tenis | tenis | üyeniz |  |
-| 106 | Performans Tenis Akademisi | info@pta.com.tr | tenis | tenis | üyeniz |  |
-| 107 | Maçka Tenis | mackatenis@gmail.com | tenis | tenis | üyeniz |  |
+| 73 | Apex Veteriner Kliniği | info@apexvet.com.tr | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 74 | Ortivet | info@ortivet.com | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 75 | Borvet | info@borvet.com | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 76 | Rönesans Veteriner | ronesansvet35@gmail.com | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 77 | Vetes Veteriner | hi@vetesveteriner.com | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 78 | Vetrium Hayvan Hastanesi | info@ankaravetrium.com | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 79 | Anatolia Hayvan Hastanesi | anatolia@anatoliapet.com | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 80 | Vega Veteriner Kliniği | bilgi@vegaveterinerklinigi.com | veteriner | veteriner | hayvan sahibi | 1 Ara |
+| 81 | Ata Estetik | info@ataestetik.com | lazer | lazer | müşteriniz | 1 Ara |
+| 82 | Ankara Lazer | ankaralazer@gmail.com | lazer | lazer | müşteriniz | 1 Ara |
+| 83 | Laserlab | iletisim@laserlab.tr | lazer | lazer | müşteriniz | 1 Ara |
+| 84 | Clinika Estetik | info@clinikaestetik.com | lazer | lazer | müşteriniz | 1 Ara |
+| 85 | Bakırköy Lazer | info@bakirkoylazer.com | lazer | lazer | müşteriniz | 1 Ara |
+| 86 | MediDerm | info@mediderm.com.tr | lazer | lazer | müşteriniz | 1 Ara |
+| 87 | Novar Poliklinik | info@novarpoliklinik.com | lazer | lazer | müşteriniz | 1 Ara |
+| 88 | Dr. Beauty Laser | info@drbeautylaser.com | lazer | lazer | müşteriniz | 1 Ara |
+| 89 | Aslı Eralp Lazer ve Güzellik | doktoraslieralp@gmail.com | lazer | lazer | müşteriniz | 1 Ara |
+| 90 | Kent Güzellik Merkezi | kentguzellikbursa@hotmail.com | lazer | lazer | müşteriniz | 1 Ara |
+| 91 | Duyses İşitme | info@duyses.com.tr | isitme | isitme | danışanınız | 1 Ara |
+| 92 | İyi Duy İşitme | iyiduyisitme@gmail.com | isitme | isitme | danışanınız | 1 Ara |
+| 93 | Başkent Ses İşitme | baskentsesisitme@gmail.com | isitme | isitme | danışanınız | 1 Ara |
+| 94 | Frekans İşitme | frekansisitmemerkezi@gmail.com | isitme | isitme | danışanınız | 1 Ara |
+| 95 | Nokta İşitme | bilgi@noktaisitme.com | isitme | isitme | danışanınız | 1 Ara |
+| 96 | Ege İşitme Cihazları | info@egeisitmecihazlari.com | isitme | isitme | danışanınız | 1 Ara |
+| 97 | Sesplus İşitme | info@sesplus.com.tr | isitme | isitme | danışanınız | 1 Ara |
+| 98 | Antalya İşitme Cihazları Merkezi | info@antalyaisitme.com | isitme | isitme | danışanınız | 1 Ara |
+| 99 | Diyalog İşitme | diyalogisitme@gmail.com | isitme | isitme | danışanınız | 1 Ara |
+| 100 | İstanbul İşitme Merkezi | info@istanbulisitme.com | isitme | isitme | danışanınız | 1 Ara |
+| 101 | Uzman İşitme Merkezi | bakirkoy@uzmanisitme.com.tr | isitme | isitme | danışanınız | 1 Ara |
+| 102 | Teta Ses | info@tetases.com.tr | isitme | isitme | danışanınız | 1 Ara |
+| 103 | Neva İşitme | info@nevaisitme.com | isitme | isitme | danışanınız | 1 Ara |
+| 104 | Özel Tenis Kursu | info@ozelteniskursu.com | tenis | tenis | üyeniz | 1 Ara |
+| 105 | Tennis Club | info@tennisclub.com.tr | tenis | tenis | üyeniz | 1 Ara |
+| 106 | Performans Tenis Akademisi | info@pta.com.tr | tenis | tenis | üyeniz | 1 Ara |
+| 107 | Maçka Tenis | mackatenis@gmail.com | tenis | tenis | üyeniz | 1 Ara |
 | 108 | Genç Tenis Akademisi | info@genctenisakademi.com | tenis | tenis | üyeniz |  |
 | 109 | Optimum Tenis Akademisi | info@optimumtenis.com.tr | tenis | tenis | üyeniz |  |
 | 110 | Metropol Tenis Akademi | info@metropoltenisakademi.com | tenis | tenis | üyeniz |  |

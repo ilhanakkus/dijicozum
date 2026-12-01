@@ -485,3 +485,10 @@ Kullanıcı onay verdi ("Gönder"). Gönderilen: 35/35, kuyruğun 1–35. satır
 - Gönderilen: 35/35, kuyruğun 37–42 ve 44–72. satırları (fizyoterapi, pilates, veterinerin ilk 9'u). Hepsi ilk mailin dizisinde "Re:" yanıtı, merhaba@'dan, tek alıcı.
 - Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/11/30` araması 35 dizi döndürdü, gönderim sayısıyla eşit.
 - Kalan: 183 işletme (73–255).
+
+### Hatırlatma kampanyası, 3. gün (01.12.2026)
+
+- Gönderim öncesi Gmail'de gerçek yanıt ya da geri dönen mail yok.
+- Gönderilen: 35/35, kuyruğun 73–107. satırları (veterinerin son 8'i, lazer, işitme, tenisin ilk 4'ü). Hepsi ilk mailin dizisinde "Re:" yanıtı, merhaba@'dan, tek alıcı.
+- Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/01` araması 35 dizi döndürdü, gönderim sayısıyla eşit.
+- Kalan: 148 işletme (108–255).
