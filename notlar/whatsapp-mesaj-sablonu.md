@@ -140,3 +140,7 @@ Kuyruk #72–82. İletilen 7 mesaj (hepsi B): Dünya Danışma Merkezi, Aybros P
 "Merhaba, kolay gelsin 🙂 Paket seanslarını ve son dakika iptallerini hâlâ defter ya da WhatsApp'tan mı takip ediyorsunuz? Üyelerin boş derse kendisi yazıldığı, kalan seansını görebildiği küçük bir sayfa hazırladım. İlk ay ücretsiz, sonra aylık 499 TL. İncelemek ister misiniz?"
 - Link yalnızca olumlu yanıt verene gider (demo: randevu-pilates).
 - Kuyrukta yalnızca 4 gönderilmemiş pilates stüdyosu var (#128–131); yeni pilates adayları bulunacak.
+
+## Yanıt kontrolü (2 Aralık 2026)
+- Mail: ODADans ("şu an ihtiyacımız yok") ve Optimum Tenis ("ilgilenmiyoruz") hatırlatmaya ret verdi. Başka yanıt yok.
+- WhatsApp: yeni gerçek yanıt yok. İyi Duy ve Akdeniz Deva takip mesajını henüz cevaplamadı. Papyon, Sade, Rönesans, Yankı, Dem otomatik yanıt.
