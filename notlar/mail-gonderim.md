@@ -219,7 +219,7 @@ Gönderen: `merhaba@dijicozum.com` (Gmail web, uygulama içi tarayıcı). Konu: 
 | 3 | Performans Tenis Akademisi | info@pta.com.tr | A | |
 | 4 | Maçka Tenis | mackatenis@gmail.com | A | |
 | 5 | Genç Tenis Akademisi | info@genctenisakademi.com | A | |
-| 6 | Optimum Tenis Akademisi | info@optimumtenis.com.tr | A | |
+| 6 | Optimum Tenis Akademisi | info@optimumtenis.com.tr | A | 2 Ara: Olumsuz – hatırlatma mailine "İlgilenmiyoruz, çok teşekkür ederiz." |
 | 7 | Metropol Tenis Akademi | info@metropoltenisakademi.com | A | |
 | 8 | BTA Tenis Akademisi | bilgi@basaksehirtenis.com | A | |
 | 9 | Koşuyolu Tenis Kursu | bilgi@teniskursu.com.tr | A | |
@@ -274,7 +274,7 @@ Gönderen: `merhaba@dijicozum.com` (Gmail web, uygulama içi tarayıcı). Konu: 
 | 1 | VeDans | info@vedans.com | A | |
 | 2 | Dans Akademi | info@dansakademi.com.tr | A | |
 | 3 | X Dans Akademi | bilgi@xdans.com | A | |
-| 4 | ODADans | info@odadans.com | A | |
+| 4 | ODADans | info@odadans.com | A | 2 Ara: Olumsuz – hatırlatma mailine "şu an için ihtiyacımız bulunmuyor" (Ozan Aydemir) |
 | 5 | Mavidans | bilgi@mavidans.com | A | |
 | 6 | YUA Dans Atölyesi | yuadansatolyesi@gmail.com | A | |
 | 7 | Büşra & Emek Dans Akademi | info@bedansakademi.com | A | |
