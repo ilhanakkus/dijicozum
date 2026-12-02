@@ -144,3 +144,6 @@ Kuyruk #72–82. İletilen 7 mesaj (hepsi B): Dünya Danışma Merkezi, Aybros P
 ## Yanıt kontrolü (2 Aralık 2026)
 - Mail: ODADans ("şu an ihtiyacımız yok") ve Optimum Tenis ("ilgilenmiyoruz") hatırlatmaya ret verdi. Başka yanıt yok.
 - WhatsApp: yeni gerçek yanıt yok. İyi Duy ve Akdeniz Deva takip mesajını henüz cevaplamadı. Papyon, Sade, Rönesans, Yankı, Dem otomatik yanıt.
+
+## Pilates 1. tur (2 Aralık 2026, C metni, #234–241)
+8/8 gönderildi, kısıtlama uyarısı yok: Art'y, Lena, Peony, Sihirli Çember, Montes, Jungle, Otro, So Chill (hepsi Ankara). Sıradaki: #242 Geyik Pilates.

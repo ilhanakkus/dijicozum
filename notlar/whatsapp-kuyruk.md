@@ -249,14 +249,14 @@ Günde en fazla 20 mesaj. Toplu soğuk mesaj, numaranın engellenme riskini art�
 
 | # | İşletme | Telefon | Tür | Sektör | Not | Durum | |
 |---|---|---|---|---|---|---|---|
-| 234 | Art'y Pilates Stüdyo | 05462160142 | cep | pilates | Ankara Çankaya |  | |
-| 235 | Lena Pilates Studio | 05330201088 | cep | pilates | Ankara Çankaya |  | |
-| 236 | Peony Pilates Studio | 05058689668 | cep | pilates | Ankara Çankaya |  | |
-| 237 | Sihirli Çember Pilates | 05365875470 | cep | pilates | Ankara Çankaya |  | |
-| 238 | Montes Pilates | 05537361436 | cep | pilates | Ankara Çankaya |  | |
-| 239 | Jungle Pilates & Training Studio | 05062888613 | cep | pilates | Ankara Yenimahalle |  | |
-| 240 | Otro Pilates Studio | 05550518676 | cep | pilates | Ankara Batıkent |  | |
-| 241 | So Chill Pilates Studio | 05531088466 | cep | pilates | Ankara Yenimahalle |  | |
+| 234 | Art'y Pilates Stüdyo | 05462160142 | cep | pilates | Ankara Çankaya | C gönderildi 02.12 | |
+| 235 | Lena Pilates Studio | 05330201088 | cep | pilates | Ankara Çankaya | C gönderildi 02.12 | |
+| 236 | Peony Pilates Studio | 05058689668 | cep | pilates | Ankara Çankaya | C gönderildi 02.12 | |
+| 237 | Sihirli Çember Pilates | 05365875470 | cep | pilates | Ankara Çankaya | C gönderildi 02.12 | |
+| 238 | Montes Pilates | 05537361436 | cep | pilates | Ankara Çankaya | C gönderildi 02.12 | |
+| 239 | Jungle Pilates & Training Studio | 05062888613 | cep | pilates | Ankara Yenimahalle | C gönderildi 02.12 | |
+| 240 | Otro Pilates Studio | 05550518676 | cep | pilates | Ankara Batıkent | C gönderildi 02.12 | |
+| 241 | So Chill Pilates Studio | 05531088466 | cep | pilates | Ankara Yenimahalle | C gönderildi 02.12 | |
 | 242 | Geyik Pilates Stüdyo | 05358669843 | cep | pilates | Antalya Konyaaltı |  | |
 | 243 | CN Pilates Studio | 05326892366 | cep | pilates | Antalya Konyaaltı |  | |
 | 244 | The Pilates Lab Studio | 05068488504 | cep | pilates | Antalya Konyaaltı |  | |
