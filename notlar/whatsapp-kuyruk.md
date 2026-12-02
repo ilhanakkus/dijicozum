@@ -243,3 +243,39 @@ Günde en fazla 20 mesaj. Toplu soğuk mesaj, numaranın engellenme riskini art�
 | 231 | Motif Dalış Merkezi | 05327701992 | cep | dalis | 2 |  | |
 | 232 | Lykia World Diving Centre | 05343886261 | cep | dalis | 2 |  | |
 | 233 | Alien Diving Academy | 05340316484 | cep | dalis | 2 |  | |
+
+
+## Pilates adayları (2 Aralık 2026, C metni; kaynak pilatesrehberi.com Google kaydı, WhatsApp doğrulanmadı)
+
+| # | İşletme | Telefon | Tür | Sektör | Not | Durum | |
+|---|---|---|---|---|---|---|---|
+| 234 | Art'y Pilates Stüdyo | 05462160142 | cep | pilates | Ankara Çankaya |  | |
+| 235 | Lena Pilates Studio | 05330201088 | cep | pilates | Ankara Çankaya |  | |
+| 236 | Peony Pilates Studio | 05058689668 | cep | pilates | Ankara Çankaya |  | |
+| 237 | Sihirli Çember Pilates | 05365875470 | cep | pilates | Ankara Çankaya |  | |
+| 238 | Montes Pilates | 05537361436 | cep | pilates | Ankara Çankaya |  | |
+| 239 | Jungle Pilates & Training Studio | 05062888613 | cep | pilates | Ankara Yenimahalle |  | |
+| 240 | Otro Pilates Studio | 05550518676 | cep | pilates | Ankara Batıkent |  | |
+| 241 | So Chill Pilates Studio | 05531088466 | cep | pilates | Ankara Yenimahalle |  | |
+| 242 | Geyik Pilates Stüdyo | 05358669843 | cep | pilates | Antalya Konyaaltı |  | |
+| 243 | CN Pilates Studio | 05326892366 | cep | pilates | Antalya Konyaaltı |  | |
+| 244 | The Pilates Lab Studio | 05068488504 | cep | pilates | Antalya Konyaaltı |  | |
+| 245 | Elze Pilates Studio | 05435414921 | cep | pilates | Antalya Muratpaşa |  | |
+| 246 | Gaia Pilates Studio | 05303786540 | cep | pilates | Antalya Muratpaşa |  | |
+| 247 | Mububa Reformer Pilates | 05079836028 | cep | pilates | Antalya Muratpaşa |  | |
+| 248 | Zuel Pilates Studio | 05524107113 | cep | pilates | Antalya Muratpaşa |  | |
+| 249 | Chez Maya Pilates | 05389702911 | cep | pilates | Bursa Nilüfer |  | |
+| 250 | BeFit Pilates Studio | 05054540314 | cep | pilates | Bursa Nilüfer |  | |
+| 251 | Fly Pilates Studio | 05332467132 | cep | pilates | Bursa Osmangazi |  | |
+| 252 | Missfit Pilates Studio | 05358878526 | cep | pilates | Bursa Osmangazi |  | |
+| 253 | Mind Motion Pilates Studio | 05312670753 | cep | pilates | İstanbul Ataşehir |  | |
+| 254 | BB Pilates Stüdyosu | 05364040595 | cep | pilates | İstanbul Bakırköy |  | |
+| 255 | Nefes Pilates | 05376083107 | cep | pilates | İstanbul Beşiktaş |  | |
+| 256 | Body Design Pilates Stüdyosu | 05549501056 | cep | pilates | İstanbul Kadıköy |  | |
+| 257 | Nandita Pilates Studio | 05433160673 | cep | pilates | İstanbul Kadıköy |  | |
+| 258 | Happy Athletic Pilates | 05325605826 | cep | pilates | İstanbul Şişli |  | |
+| 259 | Green Life Pilates | 05466460662 | cep | pilates | İstanbul Şişli |  | |
+| 260 | New Pilates İstanbul | 05426083677 | cep | pilates | İstanbul Üsküdar |  | |
+| 261 | Karşıyaka Reformer Pilates | 05427857989 | cep | pilates | İzmir Karşıyaka |  | |
+| 262 | Positive Pilates Bornova | 05438703500 | cep | pilates | İzmir Bornova |  | |
+| 263 | Denge Pilates Reformer | 05305658474 | cep | pilates | İzmir Konak |  | |
