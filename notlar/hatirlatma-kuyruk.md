@@ -111,41 +111,41 @@
 | 105 | Tennis Club | info@tennisclub.com.tr | tenis | tenis | üyeniz | 1 Ara |
 | 106 | Performans Tenis Akademisi | info@pta.com.tr | tenis | tenis | üyeniz | 1 Ara |
 | 107 | Maçka Tenis | mackatenis@gmail.com | tenis | tenis | üyeniz | 1 Ara |
-| 108 | Genç Tenis Akademisi | info@genctenisakademi.com | tenis | tenis | üyeniz |  |
-| 109 | Optimum Tenis Akademisi | info@optimumtenis.com.tr | tenis | tenis | üyeniz |  |
-| 110 | Metropol Tenis Akademi | info@metropoltenisakademi.com | tenis | tenis | üyeniz |  |
-| 111 | BTA Tenis Akademisi | bilgi@basaksehirtenis.com | tenis | tenis | üyeniz |  |
-| 112 | Koşuyolu Tenis Kursu | bilgi@teniskursu.com.tr | tenis | tenis | üyeniz |  |
-| 113 | Ataşehir Tenis Akademisi | bilgi@atasehirtenisakademisi.com.tr | tenis | tenis | üyeniz |  |
-| 114 | Atmaca Tenis Akademi | info@atatenis.com.tr | tenis | tenis | üyeniz |  |
-| 115 | Çayyolu Tenis Kursu | can@cayyolutenis.com | tenis | tenis | üyeniz |  |
-| 116 | İncek Tennis Plus | incektennisplus@gmail.com | tenis | tenis | üyeniz |  |
-| 117 | İzmir Tenis Okulu | teniscioguz@gmail.com | tenis | tenis | üyeniz |  |
-| 118 | Bornova Tenis Kursu | destek@bornovatenis.com | tenis | tenis | üyeniz |  |
-| 119 | Tenis Atölyesi Akademi | info@tenisatolyesi.com | tenis | tenis | üyeniz |  |
-| 120 | Efor Tenis Kulübü | info@efortenis.com | tenis | tenis | üyeniz |  |
-| 121 | LD Tenis Okulları | info@ldtenis.com | tenis | tenis | üyeniz |  |
-| 122 | Anatolia Atlı Spor | anatoliaatlispor@gmail.com | binicilik | binicilik | üyeniz |  |
-| 123 | Akademi Binicilik Kulübü | info@akademibinicilik.com.tr | binicilik | binicilik | üyeniz |  |
-| 124 | Han Atlı Spor Kulübü | info@hanatlisporkulubu.com | binicilik | binicilik | üyeniz |  |
-| 125 | İshaklı Atlı Spor | ishakliatlispor@gmail.com | binicilik | binicilik | üyeniz |  |
-| 126 | Avcılar Binicilik | mehyurda@gmail.com | binicilik | binicilik | üyeniz |  |
-| 127 | İstanbul Binicilik Kulübü | info@istanbulbinicilik.com | binicilik | binicilik | üyeniz |  |
-| 128 | Valmenti Equestrian | info@valmentiequestrian.com | binicilik | binicilik | üyeniz |  |
-| 129 | Hara Atlı Spor Kulübü | info@harabinicilik.com | binicilik | binicilik | üyeniz |  |
-| 130 | Manej Urla | hello@manejurla.com | binicilik | binicilik | üyeniz |  |
-| 131 | Bursa Atlı Spor Kulübü | info@bursaatlispor.com | binicilik | binicilik | üyeniz |  |
-| 132 | Antalya At Çiftliği | info@antalyaatciftligi.com | binicilik | binicilik | üyeniz |  |
-| 133 | Güçlübey Binicilik Merkezi | info@guclubey.com.tr | binicilik | binicilik | üyeniz |  |
-| 134 | Hayberk Country Club | bilgi@hayberk.com | binicilik | binicilik | üyeniz |  |
-| 135 | Çankaya Binicilik | info@cankayabinicilik.com | binicilik | binicilik | üyeniz |  |
-| 136 | Polo Binicilik | info@polobinicilik.com.tr | binicilik | binicilik | üyeniz |  |
-| 137 | Doğuşlu Binicilik Kulübü | info@doguslubinicilik.com | binicilik | binicilik | üyeniz |  |
-| 138 | Uludağ Binicilik | info@uludagbinicilik.com | binicilik | binicilik | üyeniz |  |
-| 139 | VeDans | info@vedans.com | dans | dans | öğrenciniz |  |
-| 140 | Dans Akademi | info@dansakademi.com.tr | dans | dans | öğrenciniz |  |
-| 141 | X Dans Akademi | bilgi@xdans.com | dans | dans | öğrenciniz |  |
-| 142 | ODADans | info@odadans.com | dans | dans | öğrenciniz |  |
+| 108 | Genç Tenis Akademisi | info@genctenisakademi.com | tenis | tenis | üyeniz || 2 Ara |
+| 109 | Optimum Tenis Akademisi | info@optimumtenis.com.tr | tenis | tenis | üyeniz || 2 Ara |
+| 110 | Metropol Tenis Akademi | info@metropoltenisakademi.com | tenis | tenis | üyeniz || 2 Ara |
+| 111 | BTA Tenis Akademisi | bilgi@basaksehirtenis.com | tenis | tenis | üyeniz || 2 Ara |
+| 112 | Koşuyolu Tenis Kursu | bilgi@teniskursu.com.tr | tenis | tenis | üyeniz || 2 Ara |
+| 113 | Ataşehir Tenis Akademisi | bilgi@atasehirtenisakademisi.com.tr | tenis | tenis | üyeniz || 2 Ara |
+| 114 | Atmaca Tenis Akademi | info@atatenis.com.tr | tenis | tenis | üyeniz || 2 Ara |
+| 115 | Çayyolu Tenis Kursu | can@cayyolutenis.com | tenis | tenis | üyeniz || 2 Ara |
+| 116 | İncek Tennis Plus | incektennisplus@gmail.com | tenis | tenis | üyeniz || 2 Ara |
+| 117 | İzmir Tenis Okulu | teniscioguz@gmail.com | tenis | tenis | üyeniz || 2 Ara |
+| 118 | Bornova Tenis Kursu | destek@bornovatenis.com | tenis | tenis | üyeniz || 2 Ara |
+| 119 | Tenis Atölyesi Akademi | info@tenisatolyesi.com | tenis | tenis | üyeniz || 2 Ara |
+| 120 | Efor Tenis Kulübü | info@efortenis.com | tenis | tenis | üyeniz || 2 Ara |
+| 121 | LD Tenis Okulları | info@ldtenis.com | tenis | tenis | üyeniz || 2 Ara |
+| 122 | Anatolia Atlı Spor | anatoliaatlispor@gmail.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 123 | Akademi Binicilik Kulübü | info@akademibinicilik.com.tr | binicilik | binicilik | üyeniz || 2 Ara |
+| 124 | Han Atlı Spor Kulübü | info@hanatlisporkulubu.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 125 | İshaklı Atlı Spor | ishakliatlispor@gmail.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 126 | Avcılar Binicilik | mehyurda@gmail.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 127 | İstanbul Binicilik Kulübü | info@istanbulbinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 128 | Valmenti Equestrian | info@valmentiequestrian.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 129 | Hara Atlı Spor Kulübü | info@harabinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 130 | Manej Urla | hello@manejurla.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 131 | Bursa Atlı Spor Kulübü | info@bursaatlispor.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 132 | Antalya At Çiftliği | info@antalyaatciftligi.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 133 | Güçlübey Binicilik Merkezi | info@guclubey.com.tr | binicilik | binicilik | üyeniz || 2 Ara |
+| 134 | Hayberk Country Club | bilgi@hayberk.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 135 | Çankaya Binicilik | info@cankayabinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 136 | Polo Binicilik | info@polobinicilik.com.tr | binicilik | binicilik | üyeniz || 2 Ara |
+| 137 | Doğuşlu Binicilik Kulübü | info@doguslubinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 138 | Uludağ Binicilik | info@uludagbinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
+| 139 | VeDans | info@vedans.com | dans | dans | öğrenciniz || 2 Ara |
+| 140 | Dans Akademi | info@dansakademi.com.tr | dans | dans | öğrenciniz || 2 Ara |
+| 141 | X Dans Akademi | bilgi@xdans.com | dans | dans | öğrenciniz || 2 Ara |
+| 142 | ODADans | info@odadans.com | dans | dans | öğrenciniz || 2 Ara |
 | 143 | Mavidans | bilgi@mavidans.com | dans | dans | öğrenciniz |  |
 | 144 | YUA Dans Atölyesi | yuadansatolyesi@gmail.com | dans | dans | öğrenciniz |  |
 | 145 | Büşra & Emek Dans Akademi | info@bedansakademi.com | dans | dans | öğrenciniz |  |

@@ -492,3 +492,10 @@ Kullanıcı onay verdi ("Gönder"). Gönderilen: 35/35, kuyruğun 1–35. satır
 - Gönderilen: 35/35, kuyruğun 73–107. satırları (veterinerin son 8'i, lazer, işitme, tenisin ilk 4'ü). Hepsi ilk mailin dizisinde "Re:" yanıtı, merhaba@'dan, tek alıcı.
 - Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/01` araması 35 dizi döndürdü, gönderim sayısıyla eşit.
 - Kalan: 148 işletme (108–255).
+
+### Hatırlatma kampanyası, 4. gün (02.12.2026)
+
+- Gönderim öncesi Gmail'de yeni gerçek yanıt ya da geri dönen mail yok (Novar Poliklinik'in 1.12'deki otomatik yanıtı zaten kayıtlı).
+- Gönderilen: 35/35, kuyruğun 108–142. satırları (tenisin son 14'ü, binicilik, dansın ilk 4'ü). Hepsi ilk mailin dizisinde "Re:" yanıtı, merhaba@'dan, tek alıcı.
+- Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/02` araması 35 dizi döndürdü, gönderim sayısıyla eşit.
+- Kalan: 113 işletme (143–255).
