@@ -499,3 +499,13 @@ Kullanıcı onay verdi ("Gönder"). Gönderilen: 35/35, kuyruğun 1–35. satır
 - Gönderilen: 35/35, kuyruğun 108–142. satırları (tenisin son 14'ü, binicilik, dansın ilk 4'ü). Hepsi ilk mailin dizisinde "Re:" yanıtı, merhaba@'dan, tek alıcı.
 - Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/02` araması 35 dizi döndürdü, gönderim sayısıyla eşit.
 - Kalan: 113 işletme (143–255).
+
+### Hatırlatma kampanyası, 5. gün (03.12.2026)
+
+- Gönderimden önce Gmail'e yeni gerçek yanıt ya da geri dönen mail gelmemiş. ODADans ve Optimum Tenis retleri 2.12'de zaten işlenmişti.
+- Gönderilen: 34 mail, kuyruğun 143–163 ve 165–177. satırları (dansın son 18'i, dalışın 16'sı). Hepsi ilk mailin dizisinde "Re:" yanıtı olarak, merhaba@ adresinden ve tek alıcıya gitti.
+- Divepark Gökçeada (satır 164) gönderilmedi. İlk mailin konusunda yalnızca "Divepark" yazıyor, kuyruktaki ad konuda geçmiyor. Kural gereği durduruldu. Satır "beklemede" olarak işaretlendi; gönderilip gönderilmeyeceğine kullanıcı karar verecek.
+- ScubaDo'da (satır 172) "İleti gönderildi" bildirimi yakalanamadı. Gmail'de mailin gittiği doğrulandı.
+- Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/03` araması 34 dizi döndürdü. Sayı gönderilen mail sayısıyla aynı.
+- Kuyruktaki 108–142. satırlarda bozuk "|| 2 Ara" sütun biçimi düzeltildi.
+- Kalan: 78 işletme (178–255), bunlara satır 164 dahil değil.

@@ -111,76 +111,76 @@
 | 105 | Tennis Club | info@tennisclub.com.tr | tenis | tenis | üyeniz | 1 Ara |
 | 106 | Performans Tenis Akademisi | info@pta.com.tr | tenis | tenis | üyeniz | 1 Ara |
 | 107 | Maçka Tenis | mackatenis@gmail.com | tenis | tenis | üyeniz | 1 Ara |
-| 108 | Genç Tenis Akademisi | info@genctenisakademi.com | tenis | tenis | üyeniz || 2 Ara |
-| 109 | Optimum Tenis Akademisi | info@optimumtenis.com.tr | tenis | tenis | üyeniz || 2 Ara |
-| 110 | Metropol Tenis Akademi | info@metropoltenisakademi.com | tenis | tenis | üyeniz || 2 Ara |
-| 111 | BTA Tenis Akademisi | bilgi@basaksehirtenis.com | tenis | tenis | üyeniz || 2 Ara |
-| 112 | Koşuyolu Tenis Kursu | bilgi@teniskursu.com.tr | tenis | tenis | üyeniz || 2 Ara |
-| 113 | Ataşehir Tenis Akademisi | bilgi@atasehirtenisakademisi.com.tr | tenis | tenis | üyeniz || 2 Ara |
-| 114 | Atmaca Tenis Akademi | info@atatenis.com.tr | tenis | tenis | üyeniz || 2 Ara |
-| 115 | Çayyolu Tenis Kursu | can@cayyolutenis.com | tenis | tenis | üyeniz || 2 Ara |
-| 116 | İncek Tennis Plus | incektennisplus@gmail.com | tenis | tenis | üyeniz || 2 Ara |
-| 117 | İzmir Tenis Okulu | teniscioguz@gmail.com | tenis | tenis | üyeniz || 2 Ara |
-| 118 | Bornova Tenis Kursu | destek@bornovatenis.com | tenis | tenis | üyeniz || 2 Ara |
-| 119 | Tenis Atölyesi Akademi | info@tenisatolyesi.com | tenis | tenis | üyeniz || 2 Ara |
-| 120 | Efor Tenis Kulübü | info@efortenis.com | tenis | tenis | üyeniz || 2 Ara |
-| 121 | LD Tenis Okulları | info@ldtenis.com | tenis | tenis | üyeniz || 2 Ara |
-| 122 | Anatolia Atlı Spor | anatoliaatlispor@gmail.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 123 | Akademi Binicilik Kulübü | info@akademibinicilik.com.tr | binicilik | binicilik | üyeniz || 2 Ara |
-| 124 | Han Atlı Spor Kulübü | info@hanatlisporkulubu.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 125 | İshaklı Atlı Spor | ishakliatlispor@gmail.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 126 | Avcılar Binicilik | mehyurda@gmail.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 127 | İstanbul Binicilik Kulübü | info@istanbulbinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 128 | Valmenti Equestrian | info@valmentiequestrian.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 129 | Hara Atlı Spor Kulübü | info@harabinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 130 | Manej Urla | hello@manejurla.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 131 | Bursa Atlı Spor Kulübü | info@bursaatlispor.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 132 | Antalya At Çiftliği | info@antalyaatciftligi.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 133 | Güçlübey Binicilik Merkezi | info@guclubey.com.tr | binicilik | binicilik | üyeniz || 2 Ara |
-| 134 | Hayberk Country Club | bilgi@hayberk.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 135 | Çankaya Binicilik | info@cankayabinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 136 | Polo Binicilik | info@polobinicilik.com.tr | binicilik | binicilik | üyeniz || 2 Ara |
-| 137 | Doğuşlu Binicilik Kulübü | info@doguslubinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 138 | Uludağ Binicilik | info@uludagbinicilik.com | binicilik | binicilik | üyeniz || 2 Ara |
-| 139 | VeDans | info@vedans.com | dans | dans | öğrenciniz || 2 Ara |
-| 140 | Dans Akademi | info@dansakademi.com.tr | dans | dans | öğrenciniz || 2 Ara |
-| 141 | X Dans Akademi | bilgi@xdans.com | dans | dans | öğrenciniz || 2 Ara |
-| 142 | ODADans | info@odadans.com | dans | dans | öğrenciniz || 2 Ara |
-| 143 | Mavidans | bilgi@mavidans.com | dans | dans | öğrenciniz |  |
-| 144 | YUA Dans Atölyesi | yuadansatolyesi@gmail.com | dans | dans | öğrenciniz |  |
-| 145 | Büşra & Emek Dans Akademi | info@bedansakademi.com | dans | dans | öğrenciniz |  |
-| 146 | Havana Studio | info@havanastudio.com.tr | dans | dans | öğrenciniz |  |
-| 147 | Tolga Han Dans | info@tolgahandansbahcesehir.com | dans | dans | öğrenciniz |  |
-| 148 | Tango Nar | info@tangonar.com | dans | dans | öğrenciniz |  |
-| 149 | Flex Dans Akademi | info@flexakademi.com | dans | dans | öğrenciniz |  |
-| 150 | Trio Dans Akademisi | triodans@gmail.com | dans | dans | öğrenciniz |  |
-| 151 | Salsa Ankara Dans | info@salsaankaradans.com.tr | dans | dans | öğrenciniz |  |
-| 152 | Mady Dans Okulları | info@madydans.com | dans | dans | öğrenciniz |  |
-| 153 | Yumlu Akademi | info@yumluakademi.com | dans | dans | öğrenciniz |  |
-| 154 | İzmir Dans Atölyesi | izmirdansatolyesi@gmail.com | dans | dans | öğrenciniz |  |
-| 155 | Aura Sahne Sanatları | aurasahnesanatlari@gmail.com | dans | dans | öğrenciniz |  |
-| 156 | Viadance | infoviadance@gmail.com | dans | dans | öğrenciniz |  |
-| 157 | Nüans Dans ve Sanat Evi | info@nuansdans.com.tr | dans | dans | öğrenciniz |  |
-| 158 | Eskişehir Danset | danseteskisehir26@gmail.com | dans | dans | öğrenciniz |  |
-| 159 | Yıldız Dans Akademi | info@yildizdansakademi.com | dans | dans | öğrenciniz |  |
-| 160 | Max Dance Studio | maxdance@maxdance.com.tr | dans | dans | öğrenciniz |  |
-| 161 | Bahçeşehir Diving | info@bahcesehirdiving.com | dalis | dalis | öğrenciniz |  |
-| 162 | Arden Diving | ardendiving@gmail.com | dalis | dalis | öğrenciniz |  |
-| 163 | Ayışığı Diving | info@ayisigidiving.com | dalis | dalis | öğrenciniz |  |
-| 164 | Divepark Gökçeada | info@divepark.net | dalis | dalis | öğrenciniz |  |
-| 165 | Stingray Diving | info@stingraydiving.com | dalis | dalis | öğrenciniz |  |
-| 166 | Yunus Diving | info@yunusdiving.com | dalis | dalis | öğrenciniz |  |
-| 167 | Turkuaz Dive Center | info@turkuazdivecenter.com | dalis | dalis | öğrenciniz |  |
-| 168 | Duck Dalış Merkezi | duckdalismerkezi@gmail.com | dalis | dalis | öğrenciniz |  |
-| 169 | Rota Dalış Merkezi | info@rotadalismerkezi.com | dalis | dalis | öğrenciniz |  |
-| 170 | Dive Academy Bodrum | diveacademybodrum@gmail.com | dalis | dalis | öğrenciniz |  |
-| 171 | Diving Kaleiçi | info@divingkaleici.com | dalis | dalis | öğrenciniz |  |
-| 172 | ScubaDo | info@scubado.com.tr | dalis | dalis | öğrenciniz |  |
-| 173 | Bougainville | info@bougainville.com.tr | dalis | dalis | öğrenciniz |  |
-| 174 | Octopus Kemer | ali@octopus-kemer.com | dalis | dalis | öğrenciniz |  |
-| 175 | Kalkan Dive Centre | info@kalkandiving.com | dalis | dalis | öğrenciniz |  |
-| 176 | The Divers' Club | info@thediversclub.com.tr | dalis | dalis | öğrenciniz |  |
-| 177 | Marmaris Dalış Merkezi | info@marmarisdc.com | dalis | dalis | öğrenciniz |  |
+| 108 | Genç Tenis Akademisi | info@genctenisakademi.com | tenis | tenis | üyeniz | 2 Ara |
+| 109 | Optimum Tenis Akademisi | info@optimumtenis.com.tr | tenis | tenis | üyeniz | 2 Ara |
+| 110 | Metropol Tenis Akademi | info@metropoltenisakademi.com | tenis | tenis | üyeniz | 2 Ara |
+| 111 | BTA Tenis Akademisi | bilgi@basaksehirtenis.com | tenis | tenis | üyeniz | 2 Ara |
+| 112 | Koşuyolu Tenis Kursu | bilgi@teniskursu.com.tr | tenis | tenis | üyeniz | 2 Ara |
+| 113 | Ataşehir Tenis Akademisi | bilgi@atasehirtenisakademisi.com.tr | tenis | tenis | üyeniz | 2 Ara |
+| 114 | Atmaca Tenis Akademi | info@atatenis.com.tr | tenis | tenis | üyeniz | 2 Ara |
+| 115 | Çayyolu Tenis Kursu | can@cayyolutenis.com | tenis | tenis | üyeniz | 2 Ara |
+| 116 | İncek Tennis Plus | incektennisplus@gmail.com | tenis | tenis | üyeniz | 2 Ara |
+| 117 | İzmir Tenis Okulu | teniscioguz@gmail.com | tenis | tenis | üyeniz | 2 Ara |
+| 118 | Bornova Tenis Kursu | destek@bornovatenis.com | tenis | tenis | üyeniz | 2 Ara |
+| 119 | Tenis Atölyesi Akademi | info@tenisatolyesi.com | tenis | tenis | üyeniz | 2 Ara |
+| 120 | Efor Tenis Kulübü | info@efortenis.com | tenis | tenis | üyeniz | 2 Ara |
+| 121 | LD Tenis Okulları | info@ldtenis.com | tenis | tenis | üyeniz | 2 Ara |
+| 122 | Anatolia Atlı Spor | anatoliaatlispor@gmail.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 123 | Akademi Binicilik Kulübü | info@akademibinicilik.com.tr | binicilik | binicilik | üyeniz | 2 Ara |
+| 124 | Han Atlı Spor Kulübü | info@hanatlisporkulubu.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 125 | İshaklı Atlı Spor | ishakliatlispor@gmail.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 126 | Avcılar Binicilik | mehyurda@gmail.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 127 | İstanbul Binicilik Kulübü | info@istanbulbinicilik.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 128 | Valmenti Equestrian | info@valmentiequestrian.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 129 | Hara Atlı Spor Kulübü | info@harabinicilik.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 130 | Manej Urla | hello@manejurla.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 131 | Bursa Atlı Spor Kulübü | info@bursaatlispor.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 132 | Antalya At Çiftliği | info@antalyaatciftligi.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 133 | Güçlübey Binicilik Merkezi | info@guclubey.com.tr | binicilik | binicilik | üyeniz | 2 Ara |
+| 134 | Hayberk Country Club | bilgi@hayberk.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 135 | Çankaya Binicilik | info@cankayabinicilik.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 136 | Polo Binicilik | info@polobinicilik.com.tr | binicilik | binicilik | üyeniz | 2 Ara |
+| 137 | Doğuşlu Binicilik Kulübü | info@doguslubinicilik.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 138 | Uludağ Binicilik | info@uludagbinicilik.com | binicilik | binicilik | üyeniz | 2 Ara |
+| 139 | VeDans | info@vedans.com | dans | dans | öğrenciniz | 2 Ara |
+| 140 | Dans Akademi | info@dansakademi.com.tr | dans | dans | öğrenciniz | 2 Ara |
+| 141 | X Dans Akademi | bilgi@xdans.com | dans | dans | öğrenciniz | 2 Ara |
+| 142 | ODADans | info@odadans.com | dans | dans | öğrenciniz | 2 Ara |
+| 143 | Mavidans | bilgi@mavidans.com | dans | dans | öğrenciniz | 3 Ara |
+| 144 | YUA Dans Atölyesi | yuadansatolyesi@gmail.com | dans | dans | öğrenciniz | 3 Ara |
+| 145 | Büşra & Emek Dans Akademi | info@bedansakademi.com | dans | dans | öğrenciniz | 3 Ara |
+| 146 | Havana Studio | info@havanastudio.com.tr | dans | dans | öğrenciniz | 3 Ara |
+| 147 | Tolga Han Dans | info@tolgahandansbahcesehir.com | dans | dans | öğrenciniz | 3 Ara |
+| 148 | Tango Nar | info@tangonar.com | dans | dans | öğrenciniz | 3 Ara |
+| 149 | Flex Dans Akademi | info@flexakademi.com | dans | dans | öğrenciniz | 3 Ara |
+| 150 | Trio Dans Akademisi | triodans@gmail.com | dans | dans | öğrenciniz | 3 Ara |
+| 151 | Salsa Ankara Dans | info@salsaankaradans.com.tr | dans | dans | öğrenciniz | 3 Ara |
+| 152 | Mady Dans Okulları | info@madydans.com | dans | dans | öğrenciniz | 3 Ara |
+| 153 | Yumlu Akademi | info@yumluakademi.com | dans | dans | öğrenciniz | 3 Ara |
+| 154 | İzmir Dans Atölyesi | izmirdansatolyesi@gmail.com | dans | dans | öğrenciniz | 3 Ara |
+| 155 | Aura Sahne Sanatları | aurasahnesanatlari@gmail.com | dans | dans | öğrenciniz | 3 Ara |
+| 156 | Viadance | infoviadance@gmail.com | dans | dans | öğrenciniz | 3 Ara |
+| 157 | Nüans Dans ve Sanat Evi | info@nuansdans.com.tr | dans | dans | öğrenciniz | 3 Ara |
+| 158 | Eskişehir Danset | danseteskisehir26@gmail.com | dans | dans | öğrenciniz | 3 Ara |
+| 159 | Yıldız Dans Akademi | info@yildizdansakademi.com | dans | dans | öğrenciniz | 3 Ara |
+| 160 | Max Dance Studio | maxdance@maxdance.com.tr | dans | dans | öğrenciniz | 3 Ara |
+| 161 | Bahçeşehir Diving | info@bahcesehirdiving.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 162 | Arden Diving | ardendiving@gmail.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 163 | Ayışığı Diving | info@ayisigidiving.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 164 | Divepark Gökçeada | info@divepark.net | dalis | dalis | öğrenciniz | beklemede: ilk mail konusu 'Divepark', ad uyuşmuyor |
+| 165 | Stingray Diving | info@stingraydiving.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 166 | Yunus Diving | info@yunusdiving.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 167 | Turkuaz Dive Center | info@turkuazdivecenter.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 168 | Duck Dalış Merkezi | duckdalismerkezi@gmail.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 169 | Rota Dalış Merkezi | info@rotadalismerkezi.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 170 | Dive Academy Bodrum | diveacademybodrum@gmail.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 171 | Diving Kaleiçi | info@divingkaleici.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 172 | ScubaDo | info@scubado.com.tr | dalis | dalis | öğrenciniz | 3 Ara |
+| 173 | Bougainville | info@bougainville.com.tr | dalis | dalis | öğrenciniz | 3 Ara |
+| 174 | Octopus Kemer | ali@octopus-kemer.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 175 | Kalkan Dive Centre | info@kalkandiving.com | dalis | dalis | öğrenciniz | 3 Ara |
+| 176 | The Divers' Club | info@thediversclub.com.tr | dalis | dalis | öğrenciniz | 3 Ara |
+| 177 | Marmaris Dalış Merkezi | info@marmarisdc.com | dalis | dalis | öğrenciniz | 3 Ara |
 | 178 | Marmara Sualtı Merkezi | marmarasualti@gmail.com | dalis | dalis | öğrenciniz |  |
 | 179 | Fethiye Diving Centre | fethiyedivingcentre@gmail.com | dalis | dalis | öğrenciniz |  |
 | 180 | Egesub | info@egesub.com | dalis | dalis | öğrenciniz |  |
