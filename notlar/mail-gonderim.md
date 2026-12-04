@@ -509,3 +509,10 @@ Kullanıcı onay verdi ("Gönder"). Gönderilen: 35/35, kuyruğun 1–35. satır
 - Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/03` araması 34 dizi döndürdü. Sayı gönderilen mail sayısıyla aynı.
 - Kuyruktaki 108–142. satırlarda bozuk "|| 2 Ara" sütun biçimi düzeltildi.
 - Kalan: 78 işletme (178–255), bunlara satır 164 dahil değil.
+
+### Hatırlatma kampanyası, 6. gün (04.12.2026)
+
+- Gönderimden önce Gmail'e işletmelerden gerçek yanıt ya da geri dönen mail gelmemiş; gelen kutusunda yalnızca bildirim ve bültenler var.
+- Gönderilen: 35/35, kuyruğun 178–212. satırları (dalışın son 14'ü, pet kuaförün 13'ü, psikolojinin ilk 8'i). Hepsi ilk mailin dizisinde "Re:" yanıtı olarak, merhaba@ adresinden ve tek alıcıya gitti; 35'inde de "İleti gönderildi" bildirimi alındı.
+- Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/04` araması 35 dizi döndürdü. Sayı gönderilen mail sayısıyla aynı.
+- Kalan: 43 işletme (213–255), bunlara satır 164 (Divepark Gökçeada, beklemede) dahil değil.
