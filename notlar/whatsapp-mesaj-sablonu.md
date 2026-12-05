@@ -152,3 +152,8 @@ Kuyruk #72–82. İletilen 7 mesaj (hepsi B): Dünya Danışma Merkezi, Aybros P
 - Mail: Bee Pet Kuaför ret ("e-ticaret sitemiz ve randevu sistemimiz yapılıyor"). Önceki: ODADans, Optimum Tenis ret. Olumlu yanıt yok.
 - WhatsApp pilates 1. tur (8): gerçek yanıt yok; Montes otomatik karşılama. İyi Duy ve Akdeniz Deva takibe cevap vermedi.
 - Tespit: toplu soğuk mesaj (≈250 mail + ≈90 WhatsApp) 0 müşteri. Ret gerekçeleri "ihtiyaç yok / zaten yaptırıyoruz". Kanal değişikliği gerekiyor.
+
+## Sıcak adaylar için özel sayfalar (5 Aralık 2026)
+- https://dijicozum.com/demo/ozel/akdeniz-deva: kendi 6 hizmeti, Fzt. Serdar ve Nisa Beyza Mataracı, Pzt–Cum 09–19. Fiyat yazılmadı ("Merkezde belirlenir").
+- https://dijicozum.com/demo/ozel/iyi-duy: ücretsiz test, Phonak deneme, SGK, teknik servis; Kerem Aydın ve Ali Sarıyıldız; hafta içi 09–18.
+- noindex; bilgiler işletmelerin kendi sitelerinden. Henüz gönderilmedi, kullanıcı onayı bekleniyor.
