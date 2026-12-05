@@ -147,3 +147,8 @@ Kuyruk #72–82. İletilen 7 mesaj (hepsi B): Dünya Danışma Merkezi, Aybros P
 
 ## Pilates 1. tur (2 Aralık 2026, C metni, #234–241)
 8/8 gönderildi, kısıtlama uyarısı yok: Art'y, Lena, Peony, Sihirli Çember, Montes, Jungle, Otro, So Chill (hepsi Ankara). Sıradaki: #242 Geyik Pilates.
+
+## Yanıt kontrolü (5 Aralık 2026)
+- Mail: Bee Pet Kuaför ret ("e-ticaret sitemiz ve randevu sistemimiz yapılıyor"). Önceki: ODADans, Optimum Tenis ret. Olumlu yanıt yok.
+- WhatsApp pilates 1. tur (8): gerçek yanıt yok; Montes otomatik karşılama. İyi Duy ve Akdeniz Deva takibe cevap vermedi.
+- Tespit: toplu soğuk mesaj (≈250 mail + ≈90 WhatsApp) 0 müşteri. Ret gerekçeleri "ihtiyaç yok / zaten yaptırıyoruz". Kanal değişikliği gerekiyor.
