@@ -441,7 +441,7 @@ Yanıt takibine eklendi (14 kampanya, 248 işletme).
 | 2 | Yabancıdan Özel Ders | bilgi@yabancidanozelders.com | A | – |
 | 3 | Englishbox | bakirkoy@englishbox.com.tr | A | – |
 | 4 | İngiliz Akademi | info@ingilizakademi.com.tr | A | – |
-| 5 | Just English | info@justenglishtr.com | A | 13 Kas: Otomatik yanıt ("e-postanız ulaştı, ilgili departmana iletildi, dönüş sağlanacak"); gerçek yanıt bekleniyor |
+| 5 | Just English | info@justenglishtr.com | A | 13 Kas: Otomatik yanıt ("e-postanız ulaştı, ilgili departmana iletildi, dönüş sağlanacak"); 7 Ara: hatırlatma mailine aynı otomatik yanıt; gerçek yanıt bekleniyor |
 | 6 | Just For Speaking | info@justforspeaking.com | A | – |
 | 7 | TAÇ Yabancı Dil Kursu | info@kizilaytacdil.com | A | – |
 | 8 | IFB Türkiye | info@ifb-turkiye.com | A | – |
