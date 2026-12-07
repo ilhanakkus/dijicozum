@@ -216,41 +216,41 @@
 | 210 | Cem Gümüş Psikoloji | destek@cemgumus.com | psikoloji | psikoloji | danışanınız | 4 Ara |
 | 211 | Psikoloji Bakırköy | info@psikolojibakirkoy.com.tr | psikoloji | psikoloji | danışanınız | 4 Ara |
 | 212 | Onix Psikoloji | info@onixpsikoloji.com | psikoloji | psikoloji | danışanınız | 4 Ara |
-| 213 | Şişli Terapi Enstitüsü | info@sisliterapi.com | psikoloji | psikoloji | danışanınız |  |
-| 214 | Üsküdar Psikoloji | info@uskudarpsikolog.org | psikoloji | psikoloji | danışanınız |  |
-| 215 | Özne Psikoloji | oznepsikoloji2024@gmail.com | psikoloji | psikoloji | danışanınız |  |
-| 216 | Aven Psikoloji | info@avenpsikoloji.com | psikoloji | psikoloji | danışanınız |  |
-| 217 | Rola Psikoloji | info@rolapsikoloji.com | psikoloji | psikoloji | danışanınız |  |
-| 218 | Ankara Psikolog Merkezi | info@ankarapsikologmerkezi.com | psikoloji | psikoloji | danışanınız |  |
-| 219 | İzmir Şans Psikoloji | izmirsanspsikoloji@gmail.com | psikoloji | psikoloji | danışanınız |  |
-| 220 | Eka Psikoloji | info@ekapsikoloji.com | psikoloji | psikoloji | danışanınız |  |
-| 221 | Yankı Psikoloji | destek@yankipsikoloji.com | psikoloji | psikoloji | danışanınız |  |
-| 222 | Dünya Danışma Merkezi | info@dunyadanismamerkezi.com | psikoloji | psikoloji | danışanınız |  |
-| 223 | Aybros Psikoloji | info@aybrospsikoloji.com | psikoloji | psikoloji | danışanınız |  |
-| 224 | İDA Psikoloji | bilgi@idapsikoloji.com | psikoloji | psikoloji | danışanınız |  |
-| 225 | Bornova Pedagog | psikolojiizmir@gmail.com | psikoloji | psikoloji | danışanınız |  |
-| 226 | Sade Psikoloji | info@sadepsikoloji.com.tr | psikoloji | psikoloji | danışanınız |  |
-| 227 | Bursa Pozitif Yaşam | bursapozitifyasam@gmail.com | psikoloji | psikoloji | danışanınız |  |
-| 228 | Mia Psikoloji | bilgi@miapsikolojibursa.com | psikoloji | psikoloji | danışanınız |  |
-| 229 | Pendik Auto Detailing | info@pendikautodetailing.com | detailing | detailing | müşteriniz |  |
-| 230 | X10 Car Detailing | x10detailing@gmail.com | detailing | detailing | müşteriniz |  |
-| 231 | Car City Detailing | info@carcitydetailing.com | detailing | detailing | müşteriniz |  |
-| 232 | Enkar Garage | enkargarage@gmail.com | detailing | detailing | müşteriniz |  |
-| 233 | İstanbul Araç Seramik Kaplama | info@istanbularacseramikkaplama.com | detailing | detailing | müşteriniz |  |
-| 234 | Automix Detailing | info@automix.tr | detailing | detailing | müşteriniz |  |
-| 235 | Çankaya Garage | info@cankayagarage.com | detailing | detailing | müşteriniz |  |
-| 236 | DBY Detailing | dbydetailing@gmail.com | detailing | detailing | müşteriniz |  |
-| 237 | CS Detailing | info@izmirdetailing.com | detailing | detailing | müşteriniz |  |
-| 238 | İzmir PPF Merkezi | info@izmirppfmerkezi.com | detailing | detailing | müşteriniz |  |
-| 239 | Finish Auto Detailing | info@finishautodetailing.com | detailing | detailing | müşteriniz |  |
-| 240 | BeCar Studio | becarstudio.tr@gmail.com | detailing | detailing | müşteriniz |  |
-| 241 | Master Garage | info@mastergarage.com.tr | detailing | detailing | müşteriniz |  |
-| 242 | Mersin Çizik Onarım | iletisim@mersincizikonarim.com | detailing | detailing | müşteriniz |  |
-| 243 | SDM Dil Okulu | info@sdm.com.tr | dil | dil | öğrenciniz |  |
-| 244 | Yabancıdan Özel Ders | bilgi@yabancidanozelders.com | dil | dil | öğrenciniz |  |
-| 245 | Englishbox | bakirkoy@englishbox.com.tr | dil | dil | öğrenciniz |  |
-| 246 | İngiliz Akademi | info@ingilizakademi.com.tr | dil | dil | öğrenciniz |  |
-| 247 | Just English | info@justenglishtr.com | dil | dil | öğrenciniz |  |
+| 213 | Şişli Terapi Enstitüsü | info@sisliterapi.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 214 | Üsküdar Psikoloji | info@uskudarpsikolog.org | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 215 | Özne Psikoloji | oznepsikoloji2024@gmail.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 216 | Aven Psikoloji | info@avenpsikoloji.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 217 | Rola Psikoloji | info@rolapsikoloji.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 218 | Ankara Psikolog Merkezi | info@ankarapsikologmerkezi.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 219 | İzmir Şans Psikoloji | izmirsanspsikoloji@gmail.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 220 | Eka Psikoloji | info@ekapsikoloji.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 221 | Yankı Psikoloji | destek@yankipsikoloji.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 222 | Dünya Danışma Merkezi | info@dunyadanismamerkezi.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 223 | Aybros Psikoloji | info@aybrospsikoloji.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 224 | İDA Psikoloji | bilgi@idapsikoloji.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 225 | Bornova Pedagog | psikolojiizmir@gmail.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 226 | Sade Psikoloji | info@sadepsikoloji.com.tr | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 227 | Bursa Pozitif Yaşam | bursapozitifyasam@gmail.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 228 | Mia Psikoloji | bilgi@miapsikolojibursa.com | psikoloji | psikoloji | danışanınız | 7 Ara |
+| 229 | Pendik Auto Detailing | info@pendikautodetailing.com | detailing | detailing | müşteriniz | 7 Ara |
+| 230 | X10 Car Detailing | x10detailing@gmail.com | detailing | detailing | müşteriniz | 7 Ara |
+| 231 | Car City Detailing | info@carcitydetailing.com | detailing | detailing | müşteriniz | 7 Ara |
+| 232 | Enkar Garage | enkargarage@gmail.com | detailing | detailing | müşteriniz | 7 Ara |
+| 233 | İstanbul Araç Seramik Kaplama | info@istanbularacseramikkaplama.com | detailing | detailing | müşteriniz | 7 Ara |
+| 234 | Automix Detailing | info@automix.tr | detailing | detailing | müşteriniz | 7 Ara |
+| 235 | Çankaya Garage | info@cankayagarage.com | detailing | detailing | müşteriniz | 7 Ara |
+| 236 | DBY Detailing | dbydetailing@gmail.com | detailing | detailing | müşteriniz | 7 Ara |
+| 237 | CS Detailing | info@izmirdetailing.com | detailing | detailing | müşteriniz | 7 Ara |
+| 238 | İzmir PPF Merkezi | info@izmirppfmerkezi.com | detailing | detailing | müşteriniz | 7 Ara |
+| 239 | Finish Auto Detailing | info@finishautodetailing.com | detailing | detailing | müşteriniz | 7 Ara |
+| 240 | BeCar Studio | becarstudio.tr@gmail.com | detailing | detailing | müşteriniz | 7 Ara |
+| 241 | Master Garage | info@mastergarage.com.tr | detailing | detailing | müşteriniz | 7 Ara |
+| 242 | Mersin Çizik Onarım | iletisim@mersincizikonarim.com | detailing | detailing | müşteriniz | 7 Ara |
+| 243 | SDM Dil Okulu | info@sdm.com.tr | dil | dil | öğrenciniz | 7 Ara |
+| 244 | Yabancıdan Özel Ders | bilgi@yabancidanozelders.com | dil | dil | öğrenciniz | 7 Ara |
+| 245 | Englishbox | bakirkoy@englishbox.com.tr | dil | dil | öğrenciniz | 7 Ara |
+| 246 | İngiliz Akademi | info@ingilizakademi.com.tr | dil | dil | öğrenciniz | 7 Ara |
+| 247 | Just English | info@justenglishtr.com | dil | dil | öğrenciniz | 7 Ara |
 | 248 | Just For Speaking | info@justforspeaking.com | dil | dil | öğrenciniz |  |
 | 249 | TAÇ Yabancı Dil Kursu | info@kizilaytacdil.com | dil | dil | öğrenciniz |  |
 | 250 | IFB Türkiye | info@ifb-turkiye.com | dil | dil | öğrenciniz |  |

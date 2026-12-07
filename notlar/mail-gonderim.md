@@ -516,3 +516,11 @@ Kullanıcı onay verdi ("Gönder"). Gönderilen: 35/35, kuyruğun 1–35. satır
 - Gönderilen: 35/35, kuyruğun 178–212. satırları (dalışın son 14'ü, pet kuaförün 13'ü, psikolojinin ilk 8'i). Hepsi ilk mailin dizisinde "Re:" yanıtı olarak, merhaba@ adresinden ve tek alıcıya gitti; 35'inde de "İleti gönderildi" bildirimi alındı.
 - Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/04` araması 35 dizi döndürdü. Sayı gönderilen mail sayısıyla aynı.
 - Kalan: 43 işletme (213–255), bunlara satır 164 (Divepark Gökçeada, beklemede) dahil değil.
+
+### Hatırlatma kampanyası, 7. gün (07.12.2026)
+
+- Gönderimden önce Gmail'e işletmelerden yeni gerçek yanıt ya da geri dönen mail gelmemiş. Bee Pet Kuaför reddi 5.12'de zaten işlenmişti.
+- Gönderilen: 35/35, kuyruğun 213–247. satırları (psikolojinin son 16'sı, detailing'in 14'ü, dil okullarının ilk 5'i). Hepsi ilk mailin dizisinde "Re:" yanıtı olarak, merhaba@ adresinden ve tek alıcıya gitti.
+- İstanbul Araç Seramik Kaplama'da (satır 233) "İleti gönderildi" bildirimi yakalanamadı ve döngü durdu. Gmail'de mailin gittiği doğrulandı, gönderim 234'ten devam etti.
+- Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/07` araması 35 dizi döndürdü. Sayı gönderilen mail sayısıyla aynı.
+- Kalan: 8 işletme (248–255), bunlara satır 164 (Divepark Gökçeada, beklemede) dahil değil.
