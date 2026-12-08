@@ -524,3 +524,10 @@ Kullanıcı onay verdi ("Gönder"). Gönderilen: 35/35, kuyruğun 1–35. satır
 - İstanbul Araç Seramik Kaplama'da (satır 233) "İleti gönderildi" bildirimi yakalanamadı ve döngü durdu. Gmail'de mailin gittiği doğrulandı, gönderim 234'ten devam etti.
 - Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/07` araması 35 dizi döndürdü. Sayı gönderilen mail sayısıyla aynı.
 - Kalan: 8 işletme (248–255), bunlara satır 164 (Divepark Gökçeada, beklemede) dahil değil.
+
+### Hatırlatma kampanyası, 8. gün (08.12.2026)
+
+- Gönderimden önce Gmail'e işletmelerden yeni gerçek yanıt ya da geri dönen mail gelmemiş. Just English'in 7.12'deki otomatik yanıtı zaten kayıtlı.
+- Gönderilen: 8/8, kuyruğun 248–255. satırları (dil okullarının son 8'i). Hepsi ilk mailin dizisinde "Re:" yanıtı olarak, merhaba@ adresinden ve tek alıcıya gitti; 8'inde de "İleti gönderildi" bildirimi alındı.
+- Doğrulama: `in:sent "gözden kaçmış olabilir" after:2026/12/08` araması 8 dizi döndürdü. Sayı gönderilen mail sayısıyla aynı.
+- Kuyrukta gönderilmemiş satır kalmadı. Satır 164 (Divepark Gökçeada) hâlâ "beklemede"; kullanıcı kararı bekleniyor.

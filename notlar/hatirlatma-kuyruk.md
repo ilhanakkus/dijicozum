@@ -251,11 +251,11 @@
 | 245 | Englishbox | bakirkoy@englishbox.com.tr | dil | dil | öğrenciniz | 7 Ara |
 | 246 | İngiliz Akademi | info@ingilizakademi.com.tr | dil | dil | öğrenciniz | 7 Ara |
 | 247 | Just English | info@justenglishtr.com | dil | dil | öğrenciniz | 7 Ara |
-| 248 | Just For Speaking | info@justforspeaking.com | dil | dil | öğrenciniz |  |
-| 249 | TAÇ Yabancı Dil Kursu | info@kizilaytacdil.com | dil | dil | öğrenciniz |  |
-| 250 | IFB Türkiye | info@ifb-turkiye.com | dil | dil | öğrenciniz |  |
-| 251 | Bilişsel Akademi | info@bilisselakademi.com | dil | dil | öğrenciniz |  |
-| 252 | OYDEM Dil Okulları | oydem@oydem.com.tr | dil | dil | öğrenciniz |  |
-| 253 | Önder Dil Okulu | info@onderdil.com | dil | dil | öğrenciniz |  |
-| 254 | Language Zone | info@languagezone.com.tr | dil | dil | öğrenciniz |  |
-| 255 | British Express | antalyabritishexpress@gmail.com | dil | dil | öğrenciniz |  |
+| 248 | Just For Speaking | info@justforspeaking.com | dil | dil | öğrenciniz | 8 Ara |
+| 249 | TAÇ Yabancı Dil Kursu | info@kizilaytacdil.com | dil | dil | öğrenciniz | 8 Ara |
+| 250 | IFB Türkiye | info@ifb-turkiye.com | dil | dil | öğrenciniz | 8 Ara |
+| 251 | Bilişsel Akademi | info@bilisselakademi.com | dil | dil | öğrenciniz | 8 Ara |
+| 252 | OYDEM Dil Okulları | oydem@oydem.com.tr | dil | dil | öğrenciniz | 8 Ara |
+| 253 | Önder Dil Okulu | info@onderdil.com | dil | dil | öğrenciniz | 8 Ara |
+| 254 | Language Zone | info@languagezone.com.tr | dil | dil | öğrenciniz | 8 Ara |
+| 255 | British Express | antalyabritishexpress@gmail.com | dil | dil | öğrenciniz | 8 Ara |
