@@ -440,7 +440,7 @@ Yanıt takibine eklendi (14 kampanya, 248 işletme).
 | 1 | SDM Dil Okulu | info@sdm.com.tr | A | – |
 | 2 | Yabancıdan Özel Ders | bilgi@yabancidanozelders.com | A | – |
 | 3 | Englishbox | bakirkoy@englishbox.com.tr | A | – |
-| 4 | İngiliz Akademi | info@ingilizakademi.com.tr | A | 8 Ara: Geri döndü (geçici) – hatırlatma maili teslim edilemedi, "450 Domain not found"; Gmail 9 Ara'ya kadar yeniden deniyor (ilk mail 13 Kas'ta sorunsuz gitmişti) |
+| 4 | İngiliz Akademi | info@ingilizakademi.com.tr | A | 8 Ara: Geri döndü (geçici) – hatırlatma maili teslim edilemedi, "450 Domain not found"; Gmail 9 Ara'ya kadar yeniden deniyor (ilk mail 13 Kas'ta sorunsuz gitmişti); 9 Ara: ikinci gecikme bildirimi, Gmail 17 saat daha deniyor, kesin sonuç bekleniyor |
 | 5 | Just English | info@justenglishtr.com | A | 13 Kas: Otomatik yanıt ("e-postanız ulaştı, ilgili departmana iletildi, dönüş sağlanacak"); 7 Ara: hatırlatma mailine aynı otomatik yanıt; gerçek yanıt bekleniyor |
 | 6 | Just For Speaking | info@justforspeaking.com | A | – |
 | 7 | TAÇ Yabancı Dil Kursu | info@kizilaytacdil.com | A | – |
