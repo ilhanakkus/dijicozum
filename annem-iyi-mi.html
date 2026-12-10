@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annem İyi mi? | Yalnız yaşayan anne-babanız için günlük kontrol</title>
+<meta name="description" content="Yalnız yaşayan anne-babanızı her gün arayıp hal hatır soran, ilacını hatırlatan, cevap vermezse size haber veren asistan. Akıllı telefon gerekmez. Bekleme listesine katılın.">
+<link rel="canonical" href="https://dijicozum.com/annem-iyi-mi">
+<meta property="og:title" content="Annem İyi mi? Yalnız yaşayan anne-babanız için günlük kontrol">
+<meta property="og:description" content="Her gün arar, ilacını hatırlatır, cevap gelmezse size haber verir. Akıllı telefon gerekmez.">
+<meta property="og:url" content="https://dijicozum.com/annem-iyi-mi">
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap&subset=latin-ext" rel="stylesheet">
+<script src="/assets/config.js"></script>
+<style>
+  :root { --bg:#fbf7f2; --ink:#1d1a17; --muted:#6b635b; --accent:#c2410c; --accent-soft:#fdeee4; --line:#ece4da; --card:#fff; --ok:#15803d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Plus Jakarta Sans",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; font-size:17px; }
+  a { color:inherit; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 18px; }
+  header { padding:18px 0; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .logo { font-weight:800; font-size:19px; text-decoration:none; }
+  .logo span { color:var(--accent); }
+  .btn { display:inline-block; background:var(--accent); color:#fff; border:0; border-radius:12px; padding:14px 22px; font:inherit; font-weight:700; text-decoration:none; cursor:pointer; }
+  .btn:hover { filter:brightness(1.07); }
+  .btn.small { padding:9px 15px; font-size:15px; }
+  .hero { padding:40px 0 56px; display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center; }
+  .eyebrow { display:inline-block; background:var(--accent-soft); color:var(--accent); font-weight:700; font-size:14px; padding:5px 12px; border-radius:99px; margin-bottom:16px; }
+  h1 { font-size:clamp(32px,5vw,48px); line-height:1.12; letter-spacing:-.02em; margin-bottom:16px; }
+  .lead { font-size:19px; color:var(--muted); margin-bottom:26px; }
+  .phone { background:#e9e2d8; border-radius:28px; padding:16px; max-width:330px; margin-left:auto; }
+  .chat { background:#efeae2; border-radius:18px; padding:14px; display:flex; flex-direction:column; gap:8px; font-size:15px; }
+  .chat .h { font-weight:700; font-size:13px; color:var(--muted); text-align:center; margin-bottom:4px; }
+  .m { max-width:85%; padding:8px 11px; border-radius:12px; box-shadow:0 1px 1px rgba(0,0,0,.06); }
+  .m.in { background:#fff; align-self:flex-start; }
+  .m.out { background:#d9fdd3; align-self:flex-end; }
+  .m small { display:block; font-size:11px; color:var(--muted); text-align:right; }
+  section { padding:52px 0; }
+  h2 { font-size:clamp(25px,3.4vw,34px); letter-spacing:-.015em; margin-bottom:12px; line-height:1.2; }
+  .sub { color:var(--muted); margin-bottom:28px; max-width:640px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; }
+  .card .n { width:34px; height:34px; border-radius:10px; background:var(--accent-soft); color:var(--accent); font-weight:800; display:grid; place-items:center; margin-bottom:12px; }
+  .card h3 { font-size:18px; margin-bottom:6px; }
+  .card p { color:var(--muted); font-size:15.5px; }
+  .band { background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  ul.checks { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:12px 24px; }
+  ul.checks li { padding-left:30px; position:relative; }
+  ul.checks li::before { content:"✓"; position:absolute; left:0; top:0; color:var(--ok); font-weight:800; }
+  .price { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:720px; }
+  .price .card b { font-size:30px; display:block; margin:6px 0 2px; }
+  .form-box { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:28px; max-width:620px; }
+  label { display:block; font-weight:600; font-size:15px; margin:14px 0 6px; }
+  input[type=text], input[type=email], input[type=tel], select { width:100%; padding:12px 14px; border:1px solid #d8cfc4; border-radius:10px; font:inherit; background:#fff; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .opts { display:grid; gap:8px; }
+  .opts label { font-weight:500; margin:0; display:flex; gap:10px; align-items:flex-start; background:#faf7f3; border:1px solid var(--line); border-radius:10px; padding:10px 12px; cursor:pointer; }
+  .consent { font-weight:400 !important; font-size:14px !important; color:var(--muted); display:flex !important; gap:10px; align-items:flex-start; }
+  .status { margin-top:12px; font-size:15px; }
+  details { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-bottom:10px; }
+  summary { font-weight:700; cursor:pointer; }
+  details p { color:var(--muted); margin-top:8px; }
+  footer { padding:36px 0 48px; color:var(--muted); font-size:14px; }
+  .hidden { display:none; }
+  @media (max-width:800px) {
+    .hero { grid-template-columns:1fr; padding-top:20px; }
+    .phone { margin:0 auto; }
+    .grid, .price, ul.checks, .row { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="/annem-iyi-mi">Annem <span>İyi mi?</span></a>
+    <a class="btn small" href="#katil">Bekleme listesi</a>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <span class="eyebrow">Yakında · İlk 100 aileye ilk ay ücretsiz</span>
+    <h1>Annenizi her gün arayan, ilacını hatırlatan, sessiz kalırsa size haber veren asistan</h1>
+    <p class="lead">Yalnız yaşayan anne-babanız için günlük kontrol. Onun akıllı telefon kullanması gerekmez: normal telefonundan arama ya da WhatsApp mesajıyla çalışır. Siz nerede olursanız olun, içiniz rahat eder.</p>
+    <a class="btn" href="#katil">Bekleme listesine katıl</a>
+  </div>
+  <div class="phone" aria-hidden="true">
+    <div class="chat">
+      <div class="h">Bugün · 09:30</div>
+      <div class="m in">Günaydın Ayşe Hanım 🌸 Nasılsınız? Sabah ilacınızı aldınız mı?<small>09:30</small></div>
+      <div class="m out">Günaydın, iyiyim. Aldım şimdi.<small>09:34</small></div>
+      <div class="m in">Ne güzel 😊 Yarın 14:00'te göz kontrolünüz var, unutmayın.<small>09:34</small></div>
+      <div class="h">Size giden özet</div>
+      <div class="m in">✅ Annen bugün 09:34'te cevap verdi, ilacını aldı. Keyfi yerinde.<small>09:35</small></div>
+    </div>
+  </div>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Nasıl çalışır?</h2>
+    <p class="sub">Kurulumu siz yaparsınız, anne-babanızın hiçbir şey öğrenmesi gerekmez.</p>
+    <div class="grid">
+      <div class="card"><div class="n">1</div><h3>Her gün hal hatır</h3><p>Belirlediğiniz saatte sıcak, kısa bir mesaj ya da sesli arama: "Nasılsınız, ilacınızı aldınız mı?"</p></div>
+      <div class="card"><div class="n">2</div><h3>Cevap yoksa alarm</h3><p>Belli bir süre ses çıkmazsa önce tekrar dener, sonra size ve istediğiniz bir komşu ya da akrabaya haber verir.</p></div>
+      <div class="card"><div class="n">3</div><h3>Size kısa özet</h3><p>Her gün tek satır: cevap verdi mi, ilacını aldı mı, bir şikâyeti var mı. Haftalık özet de gelir.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Neleri takip eder?</h2>
+    <ul class="checks">
+      <li>Sabah, öğle, akşam ilaç hatırlatması</li>
+      <li>Doktor kontrolü ve tahlil günleri</li>
+      <li>Reçete ve ilaç raporu yenileme tarihleri</li>
+      <li>"Başım dönüyor", "düştüm" gibi sözlerde size anında haber</li>
+      <li>Kardeşler arasında kimin ne zaman arayacağı</li>
+      <li>Fatura ve aidat son ödeme günleri</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Fiyat</h2>
+    <p class="sub">Bakıcı ya da huzurevi yerine geçmez; aradaki günlük takip boşluğunu doldurur. İstediğiniz ay iptal edersiniz, ödeme günü öncesi size hatırlatma gelir.</p>
+    <div class="price">
+      <div class="card"><h3>Türkiye'den</h3><b>249 TL<span style="font-size:16px;font-weight:600;color:var(--muted)"> / ay</span></b><p>Bir anne ya da baba için. İkinci kişi +100 TL.</p></div>
+      <div class="card"><h3>Yurt dışından</h3><b>9 €<span style="font-size:16px;font-weight:600;color:var(--muted)"> / ay</span></b><p>Almanya, Hollanda ve diğer ülkelerde yaşayan aileler için.</p></div>
+    </div>
+    <p class="sub" style="margin-top:16px">Bekleme listesindeki ilk 100 aileye ilk ay ücretsiz.</p>
+  </div>
+</section>
+
+<section id="katil">
+  <div class="wrap">
+    <h2>Bekleme listesine katılın</h2>
+    <p class="sub">Hizmeti açtığımızda ilk size haber vereceğiz. Şu an ödeme alınmıyor.</p>
+    <form class="form-box" id="wl" novalidate>
+      <div class="row">
+        <div><label for="ad">Adınız</label><input type="text" id="ad" name="ad" required autocomplete="name"></div>
+        <div><label for="iletisim">E-posta ya da WhatsApp numaranız</label><input type="text" id="iletisim" name="iletisim" required></div>
+      </div>
+      <label>Kimin için düşünüyorsunuz?</label>
+      <div class="opts">
+        <label><input type="radio" name="kim" value="Annem"> Annem</label>
+        <label><input type="radio" name="kim" value="Babam"> Babam</label>
+        <label><input type="radio" name="kim" value="İkisi birlikte"> İkisi birlikte</label>
+        <label><input type="radio" name="kim" value="Başka bir yakınım"> Başka bir yakınım</label>
+      </div>
+      <div class="row">
+        <div><label for="siz">Siz nerede yaşıyorsunuz?</label>
+          <select id="siz" name="siz"><option value="">Seçin</option><option>Onunla aynı şehirde</option><option>Türkiye'de başka şehirde</option><option>Yurt dışında</option></select></div>
+        <div><label for="tel">Onun telefonu</label>
+          <select id="tel" name="tel"><option value="">Seçin</option><option>Akıllı telefon, WhatsApp kullanıyor</option><option>Akıllı telefon ama zorlanıyor</option><option>Tuşlu telefon / sabit hat</option></select></div>
+      </div>
+      <label>En çok neyi dert ediyorsunuz?</label>
+      <div class="opts">
+        <label><input type="checkbox" name="dert" value="İlaçlarını unutması"> İlaçlarını unutması</label>
+        <label><input type="checkbox" name="dert" value="Düşüp kimseye haber verememesi"> Düşüp kimseye haber verememesi</label>
+        <label><input type="checkbox" name="dert" value="Yalnızlık"> Yalnız kalması, konuşacak kimsesinin olmaması</label>
+        <label><input type="checkbox" name="dert" value="Doktor ve reçete takibi"> Doktor, tahlil ve reçete takibi</label>
+      </div>
+      <label for="fiyat">249 TL / 9 € aylık ücret size nasıl geliyor?</label>
+      <select id="fiyat" name="fiyat"><option value="">Seçin</option><option>Uygun, açılınca hemen başlarım</option><option>Önce denemek isterim</option><option>Pahalı, daha az öderdim</option></select>
+      <label style="margin-top:18px" class="consent"><input type="checkbox" id="onay" required> Bilgilerimin yalnızca bu hizmetle ilgili bana dönüş yapılması için kullanılmasını kabul ediyorum. (<a href="/gizlilik">Gizlilik</a>)</label>
+      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+      <button class="btn" type="submit" id="gonder" style="margin-top:18px;width:100%">Listeye katıl</button>
+      <p class="status" id="durum" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Sık sorulanlar</h2>
+    <details><summary>Annemin bir şey indirmesi ya da öğrenmesi gerekiyor mu?</summary><p>Hayır. WhatsApp kullanıyorsa mesajla, kullanmıyorsa normal telefonuna sesli aramayla çalışır. Kurulumu siz yaparsınız.</p></details>
+    <details><summary>Acil durumda ambulans çağırır mı?</summary><p>Hayır, bu bir acil yardım servisi değildir. Cevap gelmediğinde ya da "düştüm" gibi bir söz duyduğunda size ve belirlediğiniz kişilere hemen haber verir. Acil durumda 112 aranmalıdır.</p></details>
+    <details><summary>Doktor tavsiyesi verir mi?</summary><p>Hayır. Sadece sizin ya da doktorunuzun belirlediği ilaç ve kontrol takvimini hatırlatır; tıbbi tavsiye vermez.</p></details>
+    <details><summary>Bilgiler kimlerle paylaşılır?</summary><p>Yalnızca sizin belirlediğiniz aile üyeleriyle. Bilgiler satılmaz, reklam için kullanılmaz.</p></details>
+    <details><summary>Ne zaman başlıyor?</summary><p>Hizmeti ilk ailelerle birlikte kuruyoruz. Bekleme listesindekilere sırayla haber vereceğiz.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Annem İyi mi?, <a href="/">DijiÇözüm</a> tarafından hazırlanıyor · <a href="mailto:merhaba@dijicozum.com">merhaba@dijicozum.com</a> · <a href="/gizlilik">Gizlilik</a></div>
+</footer>
+
+<script>
+const f = document.getElementById('wl'), btn = document.getElementById('gonder'), st = document.getElementById('durum');
+const val = n => (f.querySelector('input[name="' + n + '"]:checked') || {}).value || '-';
+f.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (f.botcheck.checked) return;
+  if (!f.ad.value.trim() || !f.iletisim.value.trim()) { st.style.color = '#b42318'; st.textContent = 'Lütfen adınızı ve iletişim bilginizi yazın.'; return; }
+  if (!document.getElementById('onay').checked) { st.style.color = '#b42318'; st.textContent = 'Devam etmek için onay kutusunu işaretleyin.'; return; }
+  btn.disabled = true; btn.textContent = 'Gönderiliyor…'; st.textContent = '';
+  const dert = [...f.querySelectorAll('input[name="dert"]:checked')].map(x => x.value).join(', ') || '-';
+  const src = new URLSearchParams(location.search).get('utm_source') || '-';
+  const payload = {
+    access_key: SITE.formKey,
+    subject: 'Annem İyi mi? bekleme listesi: ' + f.ad.value + ' (' + (f.siz.value || '-') + ')',
+    from_name: 'Annem İyi mi? Bekleme Listesi',
+    ad: f.ad.value, iletisim: f.iletisim.value, kimin_icin: val('kim'), nerede: f.siz.value || '-',
+    telefon_turu: f.tel.value || '-', dert: dert, fiyat_tepkisi: f.fiyat.value || '-', kaynak: src
+  };
+  if (/@/.test(f.iletisim.value)) payload.email = f.iletisim.value;
+  try {
+    const r = await fetch('https://api.web3forms.com/submit', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload) });
+    const d = await r.json();
+    if (!d.success) throw new Error(d.message || 'failed');
+    f.innerHTML = '<div style="text-align:center;padding:28px 8px"><div style="font-size:44px" aria-hidden="true">💛</div><h3 style="margin:10px 0 6px">Listeye eklendiniz</h3><p style="color:var(--muted)">Hizmet açıldığında ilk size haber vereceğiz. Teşekkürler!</p></div>';
+  } catch (x) {
+    btn.disabled = false; btn.textContent = 'Listeye katıl';
+    st.style.color = '#b42318';
+    st.innerHTML = 'Gönderilemedi. Lütfen tekrar deneyin ya da <a href="mailto:merhaba@dijicozum.com" style="text-decoration:underline">merhaba@dijicozum.com</a> adresine yazın.';
+  }
+});
+</script>
+</body>
+</html>
